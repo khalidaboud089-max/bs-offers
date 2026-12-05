@@ -514,29 +514,42 @@ body[data-rt=tech] .rt-steps div{background:rgba(255,255,255,.05);border:1px sol
 body[data-rt=tech] .rt-steps b{background:linear-gradient(135deg,#3ec6e8,#1d6a88);color:#fff}
 body[data-rt=tech] .rt-hint{color:#1d6a88}
 /* عسيري (لهوية أمانة منطقة عسير): بني غامق ورملي مع مثلثات ملوّنة من النقش العسيري */
-body[data-rt=aseer]:has(.wrap.reg){font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:linear-gradient(180deg,rgba(40,22,14,.80),rgba(59,32,22,.92)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 4L56 30L30 56L4 30Z' fill='none' stroke='%23d4af91' stroke-opacity='.10'/%3E%3C/svg%3E"),linear-gradient(160deg,#3b2016,#5b3623 60%,#7a4d35)!important;background-attachment:fixed!important;min-height:100vh}
+body[data-rt=aseer]:has(.wrap.reg){font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:radial-gradient(900px 520px at 85% 0%,rgba(212,175,145,.20),transparent 60%),radial-gradient(700px 600px at 0% 100%,rgba(163,121,86,.25),transparent 60%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='70'%3E%3Cpath d='M0 70L20 35L40 70M40 70L60 35L80 70M80 70L100 35L120 70' fill='none' stroke='%23d4af91' stroke-opacity='.07' stroke-width='1.5'/%3E%3Cpath d='M20 35L30 18L40 35M60 35L70 18L80 35M100 35L110 18L120 35' fill='none' stroke='%23d4af91' stroke-opacity='.05'/%3E%3C/svg%3E"),linear-gradient(160deg,#24130c 0%,#3b2016 45%,#5b3623 100%)!important;background-attachment:fixed!important;min-height:100vh}
+body[data-rt=aseer][data-rtimg]:has(.wrap.reg){background:linear-gradient(180deg,rgba(28,15,9,.40) 0%,rgba(36,19,12,.72) 45%,rgba(36,19,12,.92) 100%),var(--rtimg) center/cover no-repeat!important;background-attachment:fixed!important}
 body[data-rt=aseer]:has(.wrap.reg)::before{display:none!important}
-body[data-rt=aseer] .wrap.reg,body[data-rt=aseer] .wrap.reg input,body[data-rt=aseer] .wrap.reg button{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
-body[data-rt=aseer] .wrap.reg .reghead{background:#fff;border-radius:14px;padding:12px 16px 8px;margin-top:14px;border-top:4px solid #3b2016;box-shadow:0 14px 34px rgba(0,0,0,.28)}
-body[data-rt=aseer] .wrap.reg .reghead .bsl{filter:none!important}
-body[data-rt=aseer] .wrap.reg .reghead .sub,body[data-rt=aseer] .wrap.reg .reghead .sub b{color:#3b2016!important}
-body[data-rt=aseer] .rt-hero svg{display:none}
-body[data-rt=aseer] .rt-badge{background:rgba(212,175,145,.16)!important;color:#f3e8de!important;border:1px solid rgba(212,175,145,.55)!important;border-radius:6px!important}
-body[data-rt=aseer] .rt-steps div{background:rgba(255,255,255,.09)!important;border:1px solid rgba(212,175,145,.35);color:#f6efe8!important;border-radius:10px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-body[data-rt=aseer] .rt-steps b{background:#d4af91!important;color:#3b2016!important}
-body[data-rt=aseer] .wrap.reg>.card{border:none!important;border-top:5px solid #3b2016!important;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
-body[data-rt=aseer] .wrap.reg h2{color:#3b2016!important;font-weight:700}
-body[data-rt=aseer] .wrap.reg h2 svg{color:#a37956!important}
-body[data-rt=aseer] .wrap.reg label.f>span{color:#3b2016;font-weight:600}
-body[data-rt=aseer] .wrap.reg input{border-color:#e2d5c8;border-radius:8px}
-body[data-rt=aseer] .wrap.reg input:focus{border-color:#a37956!important;box-shadow:0 0 0 3px rgba(212,175,145,.45)!important}
-body[data-rt=aseer] .wrap.reg #rbtn{background:#3b2016!important;color:#fff!important;border:none;border-radius:8px;box-shadow:0 10px 22px rgba(59,32,22,.35)!important}
-body[data-rt=aseer] .wrap.reg #rbtn:hover{background:#5b3623!important}
-body[data-rt=aseer] .wrap.reg>p a,body[data-rt=aseer] .wrap.reg>.card~p{color:#f3e8de!important}
+body[data-rt=aseer] .wrap.reg,body[data-rt=aseer] .wrap.reg input,body[data-rt=aseer] .wrap.reg button,body[data-rt=aseer] .wrap.reg h1,body[data-rt=aseer] .wrap.reg h2,body[data-rt=aseer] .wrap.reg h3{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
+body[data-rt=aseer] .wrap.reg{max-width:1140px;display:grid;grid-template-columns:1fr minmax(340px,430px);grid-template-areas:"top top" "hero card" "steps card" "back back";column-gap:64px;align-items:start;padding:0 28px 40px}
+body[data-rt=aseer] .as-top{grid-area:top;display:flex;align-items:center;justify-content:space-between;padding:24px 0 22px;margin-bottom:44px;border-bottom:1px solid rgba(212,175,145,.22)}
+body[data-rt=aseer] .as-logos{display:flex;align-items:center;gap:22px}
+body[data-rt=aseer] .as-am{height:62px;width:auto;filter:brightness(0) invert(1);opacity:.96}
+body[data-rt=aseer] .as-div{width:1px;height:46px;background:linear-gradient(180deg,transparent,rgba(243,232,222,.55),transparent)}
+body[data-rt=aseer] .as-top .bsl{filter:brightness(0) invert(1)!important;opacity:.96}
+body[data-rt=aseer] .as-tag{color:#d4af91;font-size:13px;font-weight:600;letter-spacing:.2px}
+body[data-rt=aseer] .as-hero{grid-area:hero;padding-top:18px}
+body[data-rt=aseer] .as-kicker{display:inline-flex;align-items:center;gap:8px;color:#f3e8de;font-size:13.5px;font-weight:600;padding:7px 14px;border:1px solid rgba(212,175,145,.45);border-radius:99px;background:rgba(212,175,145,.10)}
+body[data-rt=aseer] .as-kicker svg{color:#d4af91}
+body[data-rt=aseer] .as-hero h1{color:#fff;font-size:clamp(32px,4.4vw,54px);line-height:1.28;font-weight:700;margin:20px 0 16px;letter-spacing:-.3px}
+body[data-rt=aseer] .as-hero h1 span{color:#d4af91;display:block}
+body[data-rt=aseer] .as-hero p{color:#e8d9cb;font-size:17.5px;line-height:1.95;max-width:520px;margin:0 0 30px}
+body[data-rt=aseer] .rt-steps{grid-area:steps;display:flex;gap:0;margin:0;counter-reset:s}
+body[data-rt=aseer] .rt-steps div{flex:1;position:relative;background:none!important;border:none!important;color:#f3e8de!important;text-align:right;padding:0 0 0 14px;font-size:14px;font-weight:600}
+body[data-rt=aseer] .rt-steps div:not(:last-child)::after{content:'';position:absolute;top:19px;right:46px;left:8px;height:1px;background:linear-gradient(90deg,transparent,rgba(212,175,145,.5))}
+body[data-rt=aseer] .rt-steps b{width:38px!important;height:38px!important;margin:0 0 10px!important;background:transparent!important;color:#d4af91!important;border:1.5px solid #d4af91;font-size:15px}
+body[data-rt=aseer] .wrap.reg>.card{grid-area:card;position:relative;overflow:hidden;border:none!important;border-radius:22px!important;padding:30px 28px 24px;box-shadow:0 40px 80px rgba(0,0,0,.45),0 0 0 1px rgba(212,175,145,.25)!important;margin-top:6px}
+body[data-rt=aseer] .wrap.reg>.card::before{content:'';position:absolute;inset:0 0 auto 0;height:5px;background:linear-gradient(90deg,#3b2016,#a37956,#d4af91)}
+body[data-rt=aseer] .wrap.reg>.card h2{color:#3b2016!important;font-weight:700;font-size:24px!important}
+body[data-rt=aseer] .wrap.reg>.card h2 svg{color:#a37956!important}
+body[data-rt=aseer] .wrap.reg label.f>span{color:#3b2016;font-weight:600;font-size:14px}
+body[data-rt=aseer] .wrap.reg input{border:1.5px solid #e6dacd;border-radius:12px;background:#fdfbf8;padding:13px 14px}
+body[data-rt=aseer] .wrap.reg input:focus{border-color:#a37956!important;background:#fff;box-shadow:0 0 0 4px rgba(212,175,145,.35)!important}
+body[data-rt=aseer] .wrap.reg #rbtn{background:linear-gradient(135deg,#3b2016,#5b3623)!important;color:#fff!important;border:none;border-radius:12px;padding:15px;font-size:16.5px;box-shadow:0 12px 26px rgba(59,32,22,.35)!important}
+body[data-rt=aseer] .wrap.reg #rbtn:hover{background:linear-gradient(135deg,#4a2a1c,#6b4129)!important}
+body[data-rt=aseer] .wrap.reg>p{grid-area:back}
+body[data-rt=aseer] .wrap.reg>p a{color:#e8d9cb!important}
 body[data-rt=aseer] .rt-hint{color:#a37956}
 body[data-rt=aseer] .rd-hero{background:linear-gradient(135deg,#3b2016,#5b3623 60%,#a37956)!important}
 body[data-rt=aseer] .rd-sec h3{color:#3b2016!important}body[data-rt=aseer] .rd-dot,body[data-rt=aseer] .rd-steps b{background:#3b2016!important}
-body[data-rt=aseer][data-rtimg]:has(.wrap.reg){background:linear-gradient(180deg,rgba(40,22,14,.55),rgba(40,22,14,.86)),var(--rtimg) center/cover no-repeat!important;background-attachment:fixed!important}
+@media (max-width:880px){body[data-rt=aseer] .wrap.reg{display:block;padding:0 18px 30px}body[data-rt=aseer] .as-top{margin-bottom:26px;padding:18px 0}body[data-rt=aseer] .as-am{height:46px}body[data-rt=aseer] .as-top .bsl{--h:38px!important}body[data-rt=aseer] .as-tag{display:none}body[data-rt=aseer] .as-hero{text-align:center;padding-top:0}body[data-rt=aseer] .as-hero p{margin:0 auto 22px;font-size:16px}body[data-rt=aseer] .rt-steps{margin:0 0 22px}body[data-rt=aseer] .rt-steps div{text-align:center;padding:0 4px;font-size:12.5px}body[data-rt=aseer] .rt-steps b{margin:0 auto 8px!important}body[data-rt=aseer] .rt-steps div:not(:last-child)::after{display:none}}
 /* شعار الجهة الشريكة جنب شعارنا */
 .rt-logos{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
 .rt-logos .rt-x{font-size:20px;opacity:.55;font-weight:300}
@@ -1650,7 +1663,8 @@ async function renderRegister(orgId){
   if(info&&info.settings)S.settings=Object.assign({},S.settings||{},info.settings);
   const rt=org?rtOf(org):'tech',T=RT_TX[rt];document.body.dataset.rt=rt;rtApply(org);
   const plogo=org&&/^(data:image\/|https:\/\/)/.test(org.logo||'')?'<span class="rt-x">×</span><img class="rt-plogo" src="'+esc(org.logo)+'" alt="'+esc(org.name)+'">':'';
-  const head='<div class="reghead"><div class="rt-logos" style="margin:10px 0 6px">'+LOGOF(70,true)+plogo+'</div>'+(org?'<p class="sub">'+T.sub(org)+'</p>':'')+'</div>'+(org?'<div class="rt-hero">'+RT_SVG[rt]+'<span class="rt-badge">'+ic('gift',14)+' '+T.badge+'</span></div>':'');
+  let head='<div class="reghead"><div class="rt-logos" style="margin:10px 0 6px">'+LOGOF(70,true)+plogo+'</div>'+(org?'<p class="sub">'+T.sub(org)+'</p>':'')+'</div>'+(org?'<div class="rt-hero">'+RT_SVG[rt]+'<span class="rt-badge">'+ic('gift',14)+' '+T.badge+'</span></div>':'');
+  if(org&&rt==='aseer'){const am=/^(data:image\/|https:\/\/)/.test(org.logo||'')?org.logo:'';head='<div class="as-top"><div class="as-logos">'+(am?'<img class="as-am" src="'+esc(am)+'" alt="'+esc(org.name)+'"><i class="as-div" aria-hidden="true"></i>':'')+LOGOF(50,true)+'</div><span class="as-tag">شراكة مجتمعية</span></div><div class="as-hero"><span class="as-kicker">'+ic('gift',15)+' عرض حصري</span><h1>مزايا وهدايا لمنسوبي<span>'+esc(org.name)+'</span></h1><p>سجّل بياناتك وتوصلك بطاقة هديتك على الواتساب فوراً، واستلمها من أي فرع من فروع بصمة الاهتمام للاتصالات في أبها.</p></div>'}
   const back=OF.session?'<p style="text-align:center"><a href="#admin" class="small">← رجوع للوحة التحكم</a></p>':'';
   if(!org){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">الرابط غير صحيح أو انحذف.</div>'+back+'</div>';return}
   const pre=pickBranch(org,info.counts||{},null);
