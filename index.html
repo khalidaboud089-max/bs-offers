@@ -452,6 +452,67 @@ body:has(.wrap.reg)::before{content:'';position:fixed;inset:0;pointer-events:non
 .wrap.reg #rbtn{background:linear-gradient(135deg,#3ec6e8,#1d6a88);color:#fff;border:none;box-shadow:0 10px 26px rgba(62,198,232,.35)}
 .wrap.reg input:focus{border-color:#3ec6e8!important;box-shadow:0 0 0 3px rgba(62,198,232,.18)!important}
 .rd-hero{background:linear-gradient(135deg,#082636,#1d6a88 70%,#3ec6e8)!important}
+/* ===== واجهات الجهات: كل جهة تطلع صفحتها بشكل قطاعها (مدارس / حكومي / شركات / تقني) ===== */
+.rt-hero{text-align:center;margin:2px 0 14px;position:relative;z-index:1}
+.rt-hero svg{width:min(260px,70vw);height:auto;display:block;margin:0 auto}
+.rt-badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:99px;margin-top:6px}
+.rt-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px;position:relative;z-index:1}
+.rt-steps div{border-radius:14px;padding:10px 6px;text-align:center;font-size:12.5px;font-weight:700;line-height:1.5}
+.rt-steps b{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;margin:0 auto 4px;font-size:14px}
+.rt-hint{font-size:12px;margin-top:4px;display:block;font-weight:500}
+/* مدارس: فاتح ومبهج، ورق كراسة وألوان أقلام */
+body[data-rt=school]:has(.wrap.reg){background:#fff8e7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke-width='2.2' stroke-linecap='round' opacity='.15'%3E%3Cpath d='M14 20l6 6 12-14' stroke='%2322a06b'/%3E%3Cpath d='M84 14l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z' stroke='%23f5a524'/%3E%3Cpath d='M20 84h22M31 73v22' stroke='%23e8505b'/%3E%3Ccircle cx='92' cy='88' r='9' stroke='%233b82f6'/%3E%3Cpath d='M56 50l10-6 10 6-10 6z' stroke='%237c5ce0'/%3E%3C/g%3E%3C/svg%3E") repeat!important;min-height:100vh}
+body[data-rt=school]:has(.wrap.reg)::before{display:none}
+body[data-rt=school] .wrap.reg .reghead .bsl{filter:none}
+body[data-rt=school] .wrap.reg .reghead .sub,body[data-rt=school] .wrap.reg .reghead .sub b{color:#5b3e0a!important}
+body[data-rt=school] .wrap.reg>p a{color:#1e5aa8!important}
+body[data-rt=school] .wrap.reg>.card{border:2px solid #ffd27a;border-radius:22px;box-shadow:0 14px 0 -6px #ffe3a3,0 24px 50px rgba(150,100,0,.14);background:#fff linear-gradient(#fff 38px,transparent 0) ,repeating-linear-gradient(#fff 0 31px,#e9f1ff 31px 32px)}
+body[data-rt=school] .wrap.reg>.card:not(.done){background-image:linear-gradient(90deg,transparent 30px,#ffd0d4 30px 32px,transparent 32px),repeating-linear-gradient(#fff 0 33px,#eaf2ff 33px 34px)}
+body[data-rt=school] .wrap.reg #rbtn{background:linear-gradient(135deg,#ff9f1c,#f15a3a);border:none;color:#fff;border-radius:16px;box-shadow:0 8px 0 #c2410c,0 14px 24px rgba(241,90,58,.3);transform:translateY(-2px)}
+body[data-rt=school] .wrap.reg #rbtn:active{transform:translateY(3px);box-shadow:0 3px 0 #c2410c}
+body[data-rt=school] .wrap.reg input,body[data-rt=school] .wrap.reg select{border-radius:12px;border:2px solid #e6ecf5;background:#fff}
+body[data-rt=school] .wrap.reg input:focus{border-color:#3b82f6!important;box-shadow:0 0 0 3px rgba(59,130,246,.18)!important}
+body[data-rt=school] .wrap.reg h2{color:#1e3a8a}
+body[data-rt=school] .rt-badge{background:#fff;color:#b45309;border:2px dashed #fbbf24}
+body[data-rt=school] .rt-steps div{background:#fff;border:2px solid #e8eefb;color:#1e3a8a}
+body[data-rt=school] .rt-steps div:nth-child(1) b{background:#22a06b;color:#fff}body[data-rt=school] .rt-steps div:nth-child(2) b{background:#3b82f6;color:#fff}body[data-rt=school] .rt-steps div:nth-child(3) b{background:#f5a524;color:#fff}
+body[data-rt=school] .rt-hint{color:#b45309}
+body[data-rt=school] .rd-hero{background:linear-gradient(135deg,#1e3a8a,#3b82f6 60%,#22a06b)!important}
+/* حكومي / إمارة: رسمي، أخضر وذهبي مع نقش هندسي */
+body[data-rt=gov]:has(.wrap.reg){background:#0b3b2e url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23c9a25a' stroke-opacity='.16' stroke-width='1.2'%3E%3Cpath d='M32 6l7.5 18.5L58 32l-18.5 7.5L32 58l-7.5-18.5L6 32l18.5-7.5z'/%3E%3Crect x='20' y='20' width='24' height='24' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E") repeat!important;min-height:100vh}
+body[data-rt=gov]:has(.wrap.reg)::before{background:radial-gradient(ellipse at 50% 0%,rgba(201,162,90,.22),transparent 60%)!important;mask-image:none!important}
+body[data-rt=gov] .wrap.reg .reghead .bsl{filter:brightness(0) invert(1)}
+body[data-rt=gov] .wrap.reg .reghead .sub,body[data-rt=gov] .wrap.reg .reghead .sub b{color:#f3e6c8!important}
+body[data-rt=gov] .wrap.reg>p a{color:#e7cf96!important}
+body[data-rt=gov] .wrap.reg>.card{border:1px solid #c9a25a;border-top:5px solid #c9a25a;border-radius:16px;box-shadow:0 30px 70px rgba(0,0,0,.35)}
+body[data-rt=gov] .wrap.reg h2{color:#0b3b2e}
+body[data-rt=gov] .wrap.reg #rbtn{background:linear-gradient(135deg,#0f6b4f,#0b3b2e);color:#fff;border:1px solid #c9a25a;box-shadow:0 10px 24px rgba(11,59,46,.35)}
+body[data-rt=gov] .wrap.reg input:focus{border-color:#0f6b4f!important;box-shadow:0 0 0 3px rgba(15,107,79,.18)!important}
+body[data-rt=gov] .rt-badge{background:rgba(201,162,90,.15);color:#f3e6c8;border:1px solid rgba(201,162,90,.6)}
+body[data-rt=gov] .rt-steps div{background:rgba(255,255,255,.06);border:1px solid rgba(201,162,90,.35);color:#f3e6c8}
+body[data-rt=gov] .rt-steps b{background:#c9a25a;color:#0b3b2e}
+body[data-rt=gov] .rt-hint{color:#0f6b4f}
+body[data-rt=gov] .rd-hero{background:linear-gradient(135deg,#0b3b2e,#0f6b4f 65%,#c9a25a)!important}
+/* شركات: أنيق، كحلي وذهبي */
+body[data-rt=biz]:has(.wrap.reg){background:radial-gradient(900px 500px at 100% 0%,rgba(212,175,95,.18),transparent 60%),linear-gradient(160deg,#0d1424,#17223a 60%,#1f2c48)!important;min-height:100vh}
+body[data-rt=biz]:has(.wrap.reg)::before{display:none}
+body[data-rt=biz] .wrap.reg .reghead .bsl{filter:brightness(0) invert(1)}
+body[data-rt=biz] .wrap.reg .reghead .sub,body[data-rt=biz] .wrap.reg .reghead .sub b{color:#e8dcc0!important}
+body[data-rt=biz] .wrap.reg>p a{color:#e2c383!important}
+body[data-rt=biz] .wrap.reg>.card{border:1px solid rgba(212,175,95,.45);border-radius:18px;box-shadow:0 30px 70px rgba(0,0,0,.4)}
+body[data-rt=biz] .wrap.reg h2{color:#17223a}
+body[data-rt=biz] .wrap.reg #rbtn{background:linear-gradient(135deg,#d4af5f,#a67c2e);color:#17223a;border:none;box-shadow:0 10px 24px rgba(166,124,46,.35)}
+body[data-rt=biz] .wrap.reg input:focus{border-color:#a67c2e!important;box-shadow:0 0 0 3px rgba(212,175,95,.2)!important}
+body[data-rt=biz] .rt-badge{background:rgba(212,175,95,.12);color:#e8dcc0;border:1px solid rgba(212,175,95,.5)}
+body[data-rt=biz] .rt-steps div{background:rgba(255,255,255,.05);border:1px solid rgba(212,175,95,.3);color:#e8dcc0}
+body[data-rt=biz] .rt-steps b{background:#d4af5f;color:#17223a}
+body[data-rt=biz] .rt-hint{color:#a67c2e}
+body[data-rt=biz] .rd-hero{background:linear-gradient(135deg,#17223a,#2c3e66 65%,#a67c2e)!important}
+/* تقني (الشكل الأصلي) */
+body[data-rt=tech] .rt-badge{background:rgba(62,198,232,.12);color:#cfe9f2;border:1px solid rgba(62,198,232,.45)}
+body[data-rt=tech] .rt-steps div{background:rgba(255,255,255,.05);border:1px solid rgba(62,198,232,.25);color:#cfe9f2}
+body[data-rt=tech] .rt-steps b{background:linear-gradient(135deg,#3ec6e8,#1d6a88);color:#fff}
+body[data-rt=tech] .rt-hint{color:#1d6a88}
 .bsl{display:inline-block;height:var(--h);background:url(https://cdn.salla.sa/QAapr/dplfh3v7Hlh3zInBcOT755vRIzi7jxIc6teFhmW0.png) no-repeat;background-size:calc(var(--h)*2.788) auto;vertical-align:middle;flex:none}
 .bsl-f{width:calc(var(--h)*2.465);background-position:calc(var(--h)*-0.1756) calc(var(--h)*-0.7143)}
 .bsl-i{width:calc(var(--h)*0.9105);background-position:calc(var(--h)*-1.7298) calc(var(--h)*-0.7143)}
@@ -474,6 +535,19 @@ const ic=(n,sz)=>'<svg class="ic" viewBox="0 0 24 24" '+(sz?'style="width:'+sz+'
 const $=(s,r=document)=>r.querySelector(s);
 const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* واجهات صفحة التسجيل: الجهة تاخذ شكل قطاعها تلقائياً، أو الشكل اللي تختاره الإدارة للجهة */
+const RT_NAMES={'':'تلقائي (حسب القطاع)',school:'مدارس وجامعات',gov:'جهات حكومية / إمارة',biz:'شركات وقطاع الأعمال',tech:'تقني (شكل بصمة الأساسي)'};
+const RT_SVG={
+school:'<svg viewBox="0 0 260 150" aria-hidden="true"><ellipse cx="130" cy="138" rx="100" ry="8" fill="#000" opacity=".06"/><path d="M40 52c30-10 60-8 90 6v74c-30-14-60-16-90-6z" fill="#fff" stroke="#3b82f6" stroke-width="4" stroke-linejoin="round"/><path d="M220 52c-30-10-60-8-90 6v74c30-14 60-16 90-6z" fill="#fff" stroke="#22a06b" stroke-width="4" stroke-linejoin="round"/><path fill="none" d="M58 72c18-4 36-2 54 6M58 88c18-4 36-2 54 6M58 104c18-4 36-2 54 6" stroke="#bfd3f8" stroke-width="3" stroke-linecap="round"/><path fill="none" d="M202 72c-18-4-36-2-54 6M202 88c-18-4-36-2-54 6M202 104c-18-4-36-2-54 6" stroke="#bfe7d3" stroke-width="3" stroke-linecap="round"/><path d="M130 10l46 18-46 18-46-18z" fill="#1e3a8a"/><path d="M106 37v14c0 6 11 11 24 11s24-5 24-11V37l-24 9z" fill="#1e3a8a"/><path d="M176 28v20" stroke="#f5a524" stroke-width="4" stroke-linecap="round"/><circle cx="176" cy="52" r="5" fill="#f5a524"/><g transform="rotate(-38 222 112)"><rect x="196" y="105" width="52" height="13" rx="3" fill="#f5a524"/><rect x="236" y="105" width="12" height="13" fill="#f9a8b0"/><path d="M196 105l-12 6.5 12 6.5z" fill="#fde2b0"/><path d="M188 109l-4 2 4 2z" fill="#333"/></g><path d="M34 22l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#f5a524"/><circle cx="232" cy="26" r="6" fill="#e8505b"/><circle cx="18" cy="96" r="4" fill="#7c5ce0"/></svg>',
+gov:'<svg viewBox="0 0 260 150" aria-hidden="true"><g fill="none" stroke="#c9a25a" stroke-width="2.5"><path d="M130 8l14 34 34 14-34 14-14 34-14-34-34-14 34-14z" fill="rgba(201,162,90,.12)"/><circle cx="130" cy="56" r="16"/></g><g fill="#f3e6c8"><rect x="46" y="104" width="168" height="8" rx="2"/><rect x="58" y="112" width="144" height="26" rx="2" fill="rgba(243,230,200,.18)" stroke="#c9a25a" stroke-width="2"/></g><g fill="#c9a25a"><path d="M72 104v-18l10-8 10 8v18zM114 104v-24l16-12 16 12v24zM168 104v-18l10-8 10 8v18z"/></g><g fill="#0b3b2e"><rect x="78" y="90" width="8" height="14" rx="4"/><rect x="124" y="84" width="12" height="20" rx="6"/><rect x="174" y="90" width="8" height="14" rx="4"/></g><path d="M64 124h132" stroke="#c9a25a" stroke-width="2" stroke-dasharray="4 5"/></svg>',
+biz:'<svg viewBox="0 0 260 150" aria-hidden="true"><rect x="70" y="46" width="120" height="84" rx="12" fill="rgba(212,175,95,.12)" stroke="#d4af5f" stroke-width="3"/><path d="M108 46v-10a8 8 0 0 1 8-8h28a8 8 0 0 1 8 8v10" fill="none" stroke="#d4af5f" stroke-width="3"/><path d="M70 82h120" stroke="#d4af5f" stroke-width="3"/><rect x="120" y="74" width="20" height="16" rx="3" fill="#d4af5f"/><path d="M206 120V84M220 120V64M234 120V96" stroke="#e8dcc0" stroke-width="6" stroke-linecap="round" opacity=".6"/><path d="M24 98l14-12 12 8 18-18" fill="none" stroke="#e8dcc0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></svg>',
+tech:'<svg viewBox="0 0 260 150" aria-hidden="true"><rect x="96" y="14" width="68" height="122" rx="14" fill="rgba(62,198,232,.1)" stroke="#3ec6e8" stroke-width="3"/><rect x="104" y="28" width="52" height="88" rx="4" fill="rgba(62,198,232,.12)"/><circle cx="130" cy="126" r="4" fill="#3ec6e8"/><path d="M118 72h24M130 60v24" stroke="#cfe9f2" stroke-width="4" stroke-linecap="round"/><path d="M40 60h40M50 80h30M180 60h40M180 80h30" stroke="#3ec6e8" stroke-width="3" stroke-linecap="round" opacity=".5"/></svg>'};
+const RT_TX={
+school:{badge:'شريكنا في دعم التعليم',sub:o=>'عرض خاص لطلاب ومنسوبي <b>'+esc(o.name)+'</b>',h:'هديتك تنتظرك 🎒',name:'اسم الطالب/ة أو المعلم/ة',phone:'رقم الجوال (واتساب)',phoneHint:'للطلاب: اكتب جوال ولي الأمر',org:'اسم المدرسة / الجامعة',btn:'سجّل واستلم هديتك',steps:['سجّل اسمك','يوصلك الكود بالواتساب','استلم هديتك من الفرع']},
+gov:{badge:'شراكة مجتمعية',sub:o=>'عرض حصري لمنسوبي <b>'+esc(o.name)+'</b>',h:'مزايا حصرية لكم',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:'اسم الجهة / الإدارة',btn:'تسجيل واستلام الكود',steps:['التسجيل','استلام الكود بالواتساب','الاستلام من الفرع']},
+biz:{badge:'برنامج مزايا الموظفين',sub:o=>'مزايا حصرية لموظفي <b>'+esc(o.name)+'</b>',h:'مزاياك تنتظرك',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:'اسم الشركة',btn:'تسجيل واستلام الكود',steps:['سجّل','يوصلك الكود','استلم من الفرع']},
+tech:{badge:'عرض خاص',sub:o=>'عرض خاص لمنسوبي <b>'+esc(o.name)+'</b>',h:'هديتك تنتظرك',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:null,btn:'تسجيل واستلام الكود',steps:['سجّل','يوصلك الكود','استلم من الفرع']}};
+const rtOf=org=>{const t=org&&org.theme;if(t&&RT_TX[t])return t;const sct=org&&org.sector;return sct==='school'?'school':sct==='gov'?'gov':'tech'};
 const SECTORS={school:'مدارس وجامعات',gov:'جهات حكومية',biz:'قطاع الأعمال'};
 const SECTOR_PILL={school:'p-s1',gov:'p-s2',biz:'p-s3'};
 const ORG_LABEL={school:'اسم المدرسة / الجامعة',gov:'اسم الجهة',biz:'اسم الشركة'};
@@ -789,6 +863,7 @@ function route(){
   const h=location.hash.replace('#','');
   $$('.modal-bg').forEach(m=>m.remove());
   document.body.classList.toggle('lp-body',h===''||h==='home');
+  if(!h.startsWith('reg-'))delete document.body.dataset.rt;
   if(h.startsWith('reg-'))return renderRegister(h.slice(4));
   if(OF.recovery)return renderSetPassword();
   if(/access_token|error_description|type=/.test(h)){history.replaceState(null,'',location.pathname+(OF.session?'#login':'#'));return route()}
@@ -895,6 +970,7 @@ function aOrgs(el){
   el.innerHTML='<div class="grid two"><form class="card'+(canForm?'':' hide')+'" id="orgForm"><h2>'+(editOrg?'تعديل جهة':'إضافة جهة جديدة')+'</h2>'+
   '<label class="f"><span>اسم الجهة</span><input type="text" name="name" required value="'+esc(o.name||'')+'" placeholder="مثال: مدرسة النور الثانوية"></label>'+
   '<label class="f"><span>القطاع</span><select name="sector">'+Object.entries(SECTORS).map(([k,v])=>'<option value="'+k+'" '+(k===sec?'selected':'')+'>'+v+'</option>').join('')+'</select></label>'+
+  '<label class="f"><span>شكل صفحة التسجيل للجهة</span><select name="theme">'+Object.entries(RT_NAMES).map(([k,v])=>'<option value="'+k+'" '+(k===(o.theme||'')?'selected':'')+'>'+v+'</option>').join('')+'</select><small class="muted" style="display:block;margin-top:4px">منسوبي الجهة يشوفون صفحة التسجيل بهالشكل. "تلقائي": المدارس بشكل المدارس، والحكومية بالشكل الرسمي.</small></label>'+
   '<label class="f"><span>الاتفاقية (العرض المطبّق)</span><select name="agreementId" id="agSel">'+(agOpts(sec)||'<option value="">— أضف اتفاقية لهذا القطاع أولاً —</option>')+'</select></label>'+
   '<div class="grid two"><label class="f"><span>اسم المسؤول</span><input type="text" name="contactName" value="'+esc(o.contactName||'')+'"></label><label class="f"><span>جوال المسؤول</span><input type="tel" name="contactPhone" value="'+esc(localPhone(o.contactPhone||''))+'" placeholder="05xxxxxxxx"></label></div>'+
   '<div style="background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px"><h3>'+ic('store')+'توزيع العملاء على الفروع</h3><label class="f"><span>طريقة التوزيع</span><select name="dmode">'+Object.entries(DIST_MODES).map(([k,v])=>'<option value="'+k+'" '+(((o.dist||{}).mode||'any')===k?'selected':'')+'>'+v+'</option>').join('')+'</select></label><div id="dBox"></div><label class="chk" style="margin:8px 0 0"><input type="checkbox" name="dstrict" '+((o.dist||{}).strict===false?'':'checked')+'> التسليم فقط في الفرع المخصص للعميل (المشرف يقدر ينقله)</label></div>'+
@@ -933,7 +1009,7 @@ function aOrgs(el){
   f.onsubmit=async e=>{e.preventDefault();const name=f.name.value.trim();if(!name)return;const cp=f.contactPhone.value.trim();const cpn=cp?normPhone(cp):'';if(cp&&!cpn){toast('رقم المسؤول غير صحيح');return}
     const phones=parsePhones(f.roster.value);if(f.restrict.checked&&!phones.length){toast('أضف أرقام القائمة المعتمدة');return}
     const dmode=f.dmode.value;if(['fill','split','choose'].includes(dmode)&&!drows.some(r=>r.on)){toast('حدد فرع واحد على الأقل للتوزيع');return}
-    const body={name,sector:f.sector.value,agreementId:f.agreementId.value||'',contactName:f.contactName.value.trim(),contactPhone:cpn||'',restrict:f.restrict.checked,rosterCount:f.restrict.checked?phones.length:0,dist:{mode:dmode,branch:dsingle,rows:drows.map(r=>({name:r.name,on:!!r.on,cap:+r.cap||0,weight:+r.weight||0})),strict:f.dstrict.checked}};
+    const body={name,sector:f.sector.value,theme:f.theme.value||'',agreementId:f.agreementId.value||'',contactName:f.contactName.value.trim(),contactPhone:cpn||'',restrict:f.restrict.checked,rosterCount:f.restrict.checked?phones.length:0,dist:{mode:dmode,branch:dsingle,rows:drows.map(r=>({name:r.name,on:!!r.on,cap:+r.cap||0,weight:+r.weight||0})),strict:f.dstrict.checked}};
     try{const id=editOrg||rid(6);if(f.restrict.checked||editOrg)await db.doc('rosters/'+id).set({phones:f.restrict.checked?phones:[]});if(editOrg){await db.doc('orgs/'+editOrg).update(body);toast('تم الحفظ')}else{await db.doc('orgs/'+id).set({...body,active:true,createdAt:nowISO()});toast('تم إنشاء الجهة والرابط')}editOrg=null;document.activeElement&&document.activeElement.blur();aOrgs(el)}catch(err){toast('ما تم الحفظ: '+(err.code||''))}};
   $$('[data-copy]',el).forEach(b=>b.onclick=()=>copy(b.dataset.copy));
   $$('[data-edit]',el).forEach(b=>b.onclick=()=>{editOrg=b.dataset.edit;aOrgs(el);window.scrollTo({top:0,behavior:'smooth'})});
@@ -1474,22 +1550,23 @@ async function renderRegister(orgId){
   let info=null;try{const r=await OF.sb.rpc('of_public_org',{p_org:orgId});info=r.data}catch(e){}
   const org=info&&info.org,ag=info&&info.agreement;
   if(info&&info.settings)S.settings=Object.assign({},S.settings||{},info.settings);
-  const head='<div class="reghead"><div style="margin:10px 0 6px">'+LOGOF(70,true)+'</div>'+(org?'<p class="sub">عرض خاص لمنسوبي <b>'+esc(org.name)+'</b></p>':'')+'</div>';
+  const rt=org?rtOf(org):'tech',T=RT_TX[rt];document.body.dataset.rt=rt;
+  const head='<div class="reghead"><div style="margin:10px 0 6px">'+LOGOF(70,true)+'</div>'+(org?'<p class="sub">'+T.sub(org)+'</p>':'')+'</div>'+(org?'<div class="rt-hero">'+RT_SVG[rt]+'<span class="rt-badge">'+ic('gift',14)+' '+T.badge+'</span></div>':'');
   const back=OF.session?'<p style="text-align:center"><a href="#admin" class="small">← رجوع للوحة التحكم</a></p>':'';
   if(!org){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">الرابط غير صحيح أو انحذف.</div>'+back+'</div>';return}
   const pre=pickBranch(org,info.counts||{},null);
   if(pre.full){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">اكتمل العدد المتاح في كل الفروع لهذا العرض. شكراً لاهتمامك.</div>'+back+'</div>';return}
   if(info.allOut){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">نفدت هدايا هذا العرض، شكراً لاهتمامك.</div>'+back+'</div>';return}
   if(org.active===false||!ag||ag.active===false||isExpired(ag)){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">التسجيل في هذا العرض مغلق حالياً.</div>'+back+'</div>';return}
-  $('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card"><h2 style="text-align:center;font-size:26px;margin:4px 0 16px">'+ic('gift',26)+' هديتك تنتظرك</h2>'+
-  '<form id="rf"><label class="f"><span>الاسم الكامل</span><input type="text" name="name" required autocomplete="name"></label><label class="f"><span>رقم الجوال (واتساب)</span><input type="tel" name="phone" required placeholder="05xxxxxxxx" inputmode="tel" style="direction:ltr;text-align:right"></label><label class="f"><span>'+ORG_LABEL[org.sector]+'</span><input type="text" name="orgLabel" required value="'+esc(org.name)+'"></label><div class="err" id="rerr"></div>'+(pre.need?'<label class="f"><span>اختر الفرع اللي بتستلم منه</span><select name="brc" required><option value="">— اختر —</option>'+pre.open.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')+'</select></label>':'')+'<button class="btn big" type="submit" id="rbtn">تسجيل واستلام الكود</button><p class="small muted" style="text-align:center;margin:8px 0 0">بالتسجيل توافق على استلام رسالة واتساب من بصمة الاهتمام.</p></form></div>'+back+'</div>';
+  $('#app').innerHTML='<div class="wrap reg">'+head+'<div class="rt-steps">'+T.steps.map((x,i)=>'<div><b>'+(i+1)+'</b>'+x+'</div>').join('')+'</div><div class="card"><h2 style="text-align:center;font-size:26px;margin:4px 0 16px">'+ic('gift',26)+' '+T.h+'</h2>'+
+  '<form id="rf"><label class="f"><span>'+T.name+'</span><input type="text" name="name" required autocomplete="name"></label><label class="f"><span>'+T.phone+(T.phoneHint?'<small class="rt-hint">'+T.phoneHint+'</small>':'')+'</span><input type="tel" name="phone" required placeholder="05xxxxxxxx" inputmode="tel" style="direction:ltr;text-align:right"></label><label class="f"><span>'+(T.org||ORG_LABEL[org.sector])+'</span><input type="text" name="orgLabel" required value="'+esc(org.name)+'"></label><div class="err" id="rerr"></div>'+(pre.need?'<label class="f"><span>اختر الفرع اللي بتستلم منه</span><select name="brc" required><option value="">— اختر —</option>'+pre.open.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')+'</select></label>':'')+'<button class="btn big" type="submit" id="rbtn">'+T.btn+'</button><p class="small muted" style="text-align:center;margin:8px 0 0">بالتسجيل توافق على استلام رسالة واتساب من بصمة الاهتمام.</p></form></div>'+back+'</div>';
   const f=$('#rf');
   f.onsubmit=async e=>{e.preventDefault();const err=$('#rerr');err.textContent='';
     const name=f.name.value.trim().replace(/\s+/g,' ');const phone=normPhone(f.phone.value);const orgLabel=f.orgLabel.value.trim();
     if(name.split(' ').length<2){err.textContent='اكتب الاسم الأول واسم العائلة على الأقل';return}
     if(!phone){err.textContent='رقم الجوال غير صحيح – اكتبه بصيغة 05xxxxxxxx';return}
     const btn=$('#rbtn');btn.disabled=true;btn.textContent='جاري التسجيل…';
-    const reset=m=>{btn.disabled=false;btn.textContent='تسجيل واستلام الكود';err.textContent=m};
+    const reset=m=>{btn.disabled=false;btn.textContent=T.btn;err.textContent=m};
     let r;try{r=await OF.sb.rpc('of_public_register',{p_org:org.id,p_name:name,p_phone:phone,p_label:orgLabel,p_branch:f.brc?f.brc.value:null})}catch(x){r={error:x}}
     if(r.error)return reset('تعذّر التسجيل، تأكد من الاتصال وحاول مرة ثانية');
     const d=r.data||{};
