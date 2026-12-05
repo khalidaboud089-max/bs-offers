@@ -766,6 +766,21 @@ body:has(.pf-app) .card nav.tabs button.on{background:#fff;color:var(--pf-d);box
  .pf-card-logo{margin-bottom:20px}
 }
 @media (max-width:480px){.pf-chip span{max-width:96px;overflow:hidden;text-overflow:ellipsis}}
+
+/* خلفيات سادة بألوان الجهات + روابط التصفّح العامة */
+body[data-rt=aseer]:not([data-rtimg]):has(.wrap.reg){background:#3B2016!important}
+html:has(body[data-rt=aseer] .wrap.reg){background:#3B2016}
+body[data-rt=edu]:not([data-rtimg]):has(.wrap.reg){background:#0E5458!important}
+html:has(body[data-rt=edu] .wrap.reg){background:#0E5458}
+body[data-rt=edu] .ed-prog{background:rgba(255,255,255,.07)}
+.as-nav{display:flex;align-items:center;gap:4px}
+.as-nav a{color:rgba(255,255,255,.88);text-decoration:none;font-size:14px;font-weight:600;padding:8px 13px;border-radius:9px;transition:background .15s,color .15s}
+.as-nav a:hover{background:rgba(255,255,255,.10);color:#fff}
+.as-nav a:first-child{border:1px solid rgba(255,255,255,.28)}
+.rg-nav{justify-content:center;flex-wrap:wrap;margin:14px auto 0;max-width:640px}
+body:not([data-rtdk]):not([data-rt=aseer]):not([data-rt=edu]):not([data-rt=tech]) .rg-nav a{color:#334155}
+@media (max-width:880px){.as-nav{gap:0}.as-nav a{font-size:12.5px;padding:6px 8px}.as-nav a:nth-child(3){display:none}}
+@media (max-width:420px){.as-top{flex-wrap:wrap;gap:10px;justify-content:center!important}}
 </style>
 </head>
 <body>
@@ -1001,7 +1016,7 @@ async function renderLanding(){
   const P=await loadPub();const L={...LP_DEFAULT,...(P.landing||{})};const ach=(L.achievements&&L.achievements.length?L.achievements:LP_DEFAULT.achievements);
   const br=(P.branches&&P.branches.length?P.branches:[{name:'فرع وسط البلد'},{name:'فرع الحزام الدائري'}]);
   const st=P.stats||{};const store=P.servicesUrl||'https://blhtm.com';
-  const homeBtn=OF.session?'<a class="lp-btn lp-btn-glass" href="#'+(isOwner||isPanelUser()?'admin':(staffMe?'staff':'account'))+'">'+(isOwner||staffMe?'لوحة التحكم':'حسابي')+'</a>':'<a class="lp-btn lp-btn-glass" href="#login">دخول منسوبي الشركة</a>';
+  const homeBtn=OF.session?'<a class="lp-btn lp-btn-glass" href="#'+(isOwner||isPanelUser()?'admin':(staffMe?'staff':'account'))+'">'+(isOwner||staffMe?'لوحة التحكم':'حسابي')+'</a>':'';
   const stats=[[br.length,'فروع في أبها'],[st.orgs,'جهة شريكة'],[st.customers,'مستفيد من عروض الجهات'],[st.delivered,'هدية مسلّمة']].filter(x=>+x[0]>0);
   $('#app').innerHTML='<div class="lp">'+
   '<header class="lp-nav" id="lpNav"><div class="lp-wrap lp-nav-in"><a href="#" class="lp-brand" aria-label="بصمة الاهتمام للاتصالات">'+LOGOF(50,true)+'</a>'+
@@ -1137,6 +1152,7 @@ function route(){
   if(OF.recovery)return renderSetPassword();
   if(/access_token|error_description|type=/.test(h)){history.replaceState(null,'',location.pathname+(OF.session?'#login':'#'));return route()}
   if(h===''||h==='home')return renderLanding();
+  if(/^(about|services|branches|ach|orgs|perks)$/.test(h)){document.body.classList.add('lp-body');return Promise.resolve(renderLanding()).then(()=>setTimeout(()=>{const e=document.getElementById(h);if(e)e.scrollIntoView({behavior:'smooth',block:'start'})},120))}
   if(!OF.session)return renderLogin();
   const isStaffUser=isOwner||!!(staffMe&&staffMe.active!==false);
   const home=()=>isStaffUser?((isOwner||(isPanelUser()&&!can('deliver.view')))?'admin':'staff'):'account';
@@ -1911,14 +1927,15 @@ async function renderRegister(arg){
   const rt=org?rtOf(org):'tech',T=RT_TX[rt];document.body.dataset.rt=rt;rtApply(org);
   const plogo=org&&/^(data:image\/|https:\/\/)/.test(org.logo||'')?'<span class="rt-x">×</span><img class="rt-plogo" src="'+esc(org.logo)+'" alt="'+esc(org.name)+'">':'';
   let head='<div class="reghead"><div class="rt-logos" style="margin:10px 0 6px">'+LOGOF(70,true)+plogo+'</div>'+(org?'<p class="sub">'+T.sub(org)+'</p>':'')+'</div>'+(org?'<div class="rt-hero">'+RT_SVG[rt]+'<span class="rt-badge">'+ic('gift',14)+' '+T.badge+'</span></div>':'');
-  if(org&&rt==='aseer'){const am=/^(data:image\/|https:\/\/)/.test(org.logo||'')?org.logo:'';head='<div class="as-top"><div class="as-logos">'+(am?'<img class="as-am" src="'+esc(am)+'" alt="'+esc(org.name)+'"><i class="as-div" aria-hidden="true"></i>':'')+LOGOF(50,true)+'</div><span class="as-tag">شراكة مجتمعية</span></div><div class="as-hero"><span class="as-kicker">'+ic('gift',15)+' عرض حصري</span><h1>مزايا وهدايا لمنسوبي<span>'+esc(org.name)+'</span></h1><p>سجّل بياناتك وتوصلك بطاقة هديتك على الواتساب فوراً، واستلمها من أي فرع من فروع بصمة الاهتمام للاتصالات في أبها.</p></div>'}
+  if(org&&rt==='aseer'){const am=/^(data:image\/|https:\/\/)/.test(org.logo||'')?org.logo:'';head='<div class="as-top"><div class="as-logos">'+(am?'<img class="as-am" src="'+esc(am)+'" alt="'+esc(org.name)+'"><i class="as-div" aria-hidden="true"></i>':'')+LOGOF(50,true)+'</div>'+'<nav class="as-nav"><a href="#">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#branches">فروعنا</a></nav>'+'</div><div class="as-hero"><span class="as-kicker">'+ic('gift',15)+' عرض حصري</span><h1>مزايا وهدايا لمنسوبي<span>'+esc(org.name)+'</span></h1><p>سجّل بياناتك وتوصلك بطاقة هديتك على الواتساب فوراً، واستلمها من أي فرع من فروع بصمة الاهتمام للاتصالات في أبها.</p></div>'}
   const SL=org&&Array.isArray(org.schools)?org.schools.filter(x=>x&&x.active!==false):[];const hasSch=!!(org&&Array.isArray(org.schools)&&org.schools.length);
   const sch=hasSch&&schId?SL.find(x=>x.id===schId)||null:null;const schBad=hasSch&&schId&&!sch;
   if(org&&rt==='edu'){const ml=/^(data:image\/|https:\/\/)/.test(org.logo||'')?org.logo:'';const meta=sch?[SCH_G[sch.g]||'',sch.stage||'',sch.district?'حي '+sch.district:''].filter(Boolean).join(' · '):'';
-    head='<div class="as-top"><div class="as-logos">'+(ml?'<img class="as-am" src="'+esc(ml)+'" alt="'+esc(org.name)+'"><i class="as-div" aria-hidden="true"></i>':'')+LOGOF(50,true)+'</div><span class="as-tag">'+ic('gift',14)+' شريك منسوبي التعليم</span></div>'+
+    head='<div class="as-top"><div class="as-logos">'+(ml?'<img class="as-am" src="'+esc(ml)+'" alt="'+esc(org.name)+'"><i class="as-div" aria-hidden="true"></i>':'')+LOGOF(50,true)+'</div>'+'<nav class="as-nav"><a href="#">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#branches">فروعنا</a></nav>'+'</div>'+
     '<div class="as-hero"><span class="as-kicker">'+ic('gift',15)+' '+(sch?'رابط خاص بمدرستك':'عرض حصري للمدارس')+'</span><h1>مزايا وهدايا لمنسوبي<span>'+esc(sch?sch.name:org.name)+'</span></h1>'+(meta?'<div class="ed-meta">'+esc(meta)+'</div>':'')+'<p>سجّل بياناتك وتوصلك بطاقة هديتك على الواتساب فوراً، واستلمها من أي فرع من فروع بصمة الاهتمام للاتصالات في أبها.</p>'+(sch?'<div class="ed-prog">ضمن برنامج <b>'+esc(org.name)+'</b></div>':'')+'</div>'}
   else if(org&&sch)head=head.replace(T.sub(org),T.sub({name:sch.name}));
-  const back=OF.session?'<p style="text-align:center"><a href="#admin" class="small">← رجوع للوحة التحكم</a></p>':'';
+  if(rt!=='aseer'&&rt!=='edu')head='<nav class="as-nav rg-nav"><a href="#">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#branches">فروعنا</a></nav>'+head;
+  const back=OF.session&&(isOwner||staffMe)?'<p style="text-align:center"><a href="#admin" class="small">← رجوع للوحة التحكم</a></p>':'';
   if(org&&(schBad||(hasSch&&!SL.length))){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">'+(schBad?'رابط المدرسة غير صحيح أو موقوف. تواصل مع إدارة مدرستك للحصول على الرابط الصحيح.':'التسجيل في هذا العرض مغلق حالياً.')+'</div>'+back+'</div>';return}
   if(!org){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">الرابط غير صحيح أو انحذف.</div>'+back+'</div>';return}
   const pre=pickBranch(org,info.counts||{},null);
@@ -1957,7 +1974,7 @@ function regDone(c,ag,existed){
   card.innerHTML=
    '<div class="rd-hero"><div class="rd-badge">'+ic('gift',30)+'</div><h2>'+(existed?'أهلاً من جديد'+(first?' يا '+esc(first):'')+'!':'مبروك'+(first?' يا '+esc(first):'')+'! 🎉')+'</h2><p>'+(existed?'أنت مسجّل في العرض من قبل، وهذي بطاقة هديتك.':'هديتك جاهزة، اعرض البطاقة في الفرع واستلمها.')+'</p></div>'+
    '<div class="rd-card"><img id="rdImg" src="'+esc(cardUrl)+'" alt="بطاقة هديتك" loading="eager"><div class="ticket hide" id="rdFb"><div class="qrbox" id="qrR"></div><div class="code">'+esc(c.id)+'</div></div></div>'+
-   '<div class="rd-actions"><button class="btn big" id="rdSave">'+ic('download',18)+' احفظ البطاقة في الصور</button></div>'+
+   '<div class="rd-actions"><button class="btn big" id="rdSave">'+ic('download',18)+' احفظ البطاقة في الصور</button><a class="btn sec big" href="#about" style="margin-top:8px">'+ic('store',18)+' تعرّف على بصمة الاهتمام</a></div>'+
    '<div class="rd-sec"><h3>'+ic('gift',18)+' '+gTitle+'</h3>'+gs.map(g=>'<div class="rd-gift"><span class="rd-dot">'+ic('check',14)+'</span>'+esc(g.name)+'</div>').join('')+(end?'<div class="rd-valid">'+ic('clock',14)+' ساري حتى '+fmtD(end)+'</div>':'')+'</div>'+
    '<div class="rd-steps"><div><b>1</b><span>تزور أقرب فرع</span></div><div><b>2</b><span>تعرض البطاقة للموظف</span></div><div><b>3</b><span>تعطيه رمز التسليم من الواتساب</span></div></div>'+
    '<div class="note rd-note">'+ic('key')+' وصلتك على الواتساب نفس البطاقة ومعها <b>رمز التسليم</b>. لا تعطي الرمز لأي أحد غير موظف الفرع.</div>'+
