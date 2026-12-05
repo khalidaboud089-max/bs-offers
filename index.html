@@ -513,6 +513,46 @@ body[data-rt=tech] .rt-badge{background:rgba(62,198,232,.12);color:#cfe9f2;borde
 body[data-rt=tech] .rt-steps div{background:rgba(255,255,255,.05);border:1px solid rgba(62,198,232,.25);color:#cfe9f2}
 body[data-rt=tech] .rt-steps b{background:linear-gradient(135deg,#3ec6e8,#1d6a88);color:#fff}
 body[data-rt=tech] .rt-hint{color:#1d6a88}
+/* عسيري (لهوية أمانة منطقة عسير): بني غامق ورملي مع مثلثات ملوّنة من النقش العسيري */
+body[data-rt=aseer]:has(.wrap.reg){background:#f6f0e7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg opacity='.5'%3E%3Cpath d='M8 30l8-14 8 14z' fill='%23ef8122' fill-opacity='.35'/%3E%3Cpath d='M56 22l8-14 8 14z' fill='%2351b845' fill-opacity='.3'/%3E%3Cpath d='M32 78l8-14 8 14z' fill='%23da3f23' fill-opacity='.3'/%3E%3Cpath d='M76 70l8-14 8 14z' fill='%2343a1d5' fill-opacity='.3'/%3E%3C/g%3E%3C/svg%3E") repeat!important;min-height:100vh}
+body[data-rt=aseer]:has(.wrap.reg)::before{content:'';display:block;position:fixed;inset:0 0 auto 0;height:14px;background:repeating-linear-gradient(90deg,#3a1f14 0 18px,#c7b2a1 18px 22px,#ef8122 22px 30px,#3a1f14 30px 34px,#51b845 34px 42px,#c7b2a1 42px 46px,#da3f23 46px 54px,#3a1f14 54px 58px,#43a1d5 58px 66px)!important;mask-image:none!important;z-index:2}
+body[data-rt=aseer] .wrap.reg .reghead .bsl{filter:none}
+body[data-rt=aseer] .wrap.reg .reghead .sub,body[data-rt=aseer] .wrap.reg .reghead .sub b{color:#3a1f14!important}
+body[data-rt=aseer] .wrap.reg>p a{color:#7a4a32!important}
+body[data-rt=aseer] .wrap.reg>.card{border:2px solid #3a1f14;border-radius:4px 22px 4px 22px;box-shadow:8px 8px 0 #c7b2a1,0 24px 50px rgba(58,31,20,.15)}
+body[data-rt=aseer] .wrap.reg h2{color:#3a1f14}
+body[data-rt=aseer] .wrap.reg #rbtn{background:#3a1f14;color:#f6f0e7;border:none;border-radius:4px 16px 4px 16px;box-shadow:0 10px 22px rgba(58,31,20,.3)}
+body[data-rt=aseer] .wrap.reg input:focus{border-color:#3a1f14!important;box-shadow:0 0 0 3px rgba(199,178,161,.5)!important}
+body[data-rt=aseer] .rt-badge{background:#3a1f14;color:#f6f0e7}
+body[data-rt=aseer] .rt-steps div{background:#fff;border:2px solid #c7b2a1;color:#3a1f14;border-radius:4px 14px 4px 14px}
+body[data-rt=aseer] .rt-steps div:nth-child(1) b{background:#ef8122;color:#fff}body[data-rt=aseer] .rt-steps div:nth-child(2) b{background:#51b845;color:#fff}body[data-rt=aseer] .rt-steps div:nth-child(3) b{background:#43a1d5;color:#fff}
+body[data-rt=aseer] .rt-hint{color:#7a4a32}
+body[data-rt=aseer] .rd-hero{background:linear-gradient(135deg,#3a1f14,#6b3d28 65%,#c7b2a1)!important}
+/* شعار الجهة الشريكة جنب شعارنا */
+.rt-logos{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
+.rt-logos .rt-x{font-size:20px;opacity:.55;font-weight:300}
+.rt-plogo{max-height:64px;max-width:160px;object-fit:contain;background:#fff;border-radius:12px;padding:6px 10px;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+/* تخصيص من لوحة التحكم: لون رئيسي وخلفية لكل جهة */
+body[data-rtc] .wrap.reg #rbtn{background:var(--rtc)!important;color:#fff!important;box-shadow:0 10px 24px color-mix(in srgb,var(--rtc) 35%,transparent)!important}
+body[data-rtc] .wrap.reg h2,body[data-rtc] .wrap.reg h2 svg{color:var(--rtc)!important}
+body[data-rtc] .rt-steps b{background:var(--rtc)!important;color:#fff!important}
+body[data-rtc] .wrap.reg>.card{border-color:var(--rtc)!important}
+body[data-rtc] .rt-badge{border-color:var(--rtc)!important}
+body[data-rtc] .rd-hero{background:linear-gradient(135deg,var(--rtc),color-mix(in srgb,var(--rtc) 60%,#000))!important}
+body[data-rtbg]:has(.wrap.reg){background:var(--rtbg)!important}
+body[data-rtbg]:has(.wrap.reg)::before{display:none!important}
+body[data-rtbg][data-rtdk] .wrap.reg .reghead .sub,body[data-rtbg][data-rtdk] .wrap.reg .reghead .sub b,body[data-rtbg][data-rtdk] .rt-steps div,body[data-rtbg][data-rtdk] .rt-badge{color:#fff!important}
+body[data-rtbg][data-rtdk] .wrap.reg>p a{color:#fff!important}
+body[data-rtbg][data-rtdk] .rt-badge{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.4)!important}body[data-rtbg]:not([data-rtdk]) .rt-badge{background:#fff!important}
+body[data-rtbg][data-rtdk] .rt-steps div{background:rgba(255,255,255,.08)!important}
+body[data-rtbg]:not([data-rtdk]) .wrap.reg .reghead .sub,body[data-rtbg]:not([data-rtdk]) .wrap.reg .reghead .sub b,body[data-rtbg]:not([data-rtdk]) .rt-badge{color:#1b2332!important}
+body[data-rtbg]:not([data-rtdk]) .rt-steps div{background:#fff!important;color:#1b2332!important}
+body[data-rtbg]:not([data-rtdk]) .wrap.reg>p a{color:#1b2332!important}
+body[data-rtbg]:not([data-rtdk]) .wrap.reg .reghead .bsl{filter:none!important}
+.cz-box{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
+.cz-row{display:flex;align-items:center;gap:10px;margin:8px 0;flex-wrap:wrap}
+.cz-row input[type=color]{width:46px;height:34px;border:1px solid var(--line);border-radius:8px;padding:2px;background:#fff}
+.cz-logo{max-height:48px;max-width:140px;border:1px solid var(--line);border-radius:8px;padding:4px;background:#fff}
 .bsl{display:inline-block;height:var(--h);background:url(https://cdn.salla.sa/QAapr/dplfh3v7Hlh3zInBcOT755vRIzi7jxIc6teFhmW0.png) no-repeat;background-size:calc(var(--h)*2.788) auto;vertical-align:middle;flex:none}
 .bsl-f{width:calc(var(--h)*2.465);background-position:calc(var(--h)*-0.1756) calc(var(--h)*-0.7143)}
 .bsl-i{width:calc(var(--h)*0.9105);background-position:calc(var(--h)*-1.7298) calc(var(--h)*-0.7143)}
@@ -536,17 +576,23 @@ const $=(s,r=document)=>r.querySelector(s);
 const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
 const esc=v=>String(v==null?'':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 /* واجهات صفحة التسجيل: الجهة تاخذ شكل قطاعها تلقائياً، أو الشكل اللي تختاره الإدارة للجهة */
-const RT_NAMES={'':'تلقائي (حسب القطاع)',school:'مدارس وجامعات',gov:'جهات حكومية / إمارة',biz:'شركات وقطاع الأعمال',tech:'تقني (شكل بصمة الأساسي)'};
+const RT_NAMES={'':'تلقائي (حسب القطاع)',school:'مدارس وجامعات',gov:'جهات حكومية / إمارة',aseer:'عسيري (ألوان أمانة منطقة عسير)',biz:'شركات وقطاع الأعمال',tech:'تقني (شكل بصمة الأساسي)'};
 const RT_SVG={
 school:'<svg viewBox="0 0 260 150" aria-hidden="true"><ellipse cx="130" cy="138" rx="100" ry="8" fill="#000" opacity=".06"/><path d="M40 52c30-10 60-8 90 6v74c-30-14-60-16-90-6z" fill="#fff" stroke="#3b82f6" stroke-width="4" stroke-linejoin="round"/><path d="M220 52c-30-10-60-8-90 6v74c30-14 60-16 90-6z" fill="#fff" stroke="#22a06b" stroke-width="4" stroke-linejoin="round"/><path fill="none" d="M58 72c18-4 36-2 54 6M58 88c18-4 36-2 54 6M58 104c18-4 36-2 54 6" stroke="#bfd3f8" stroke-width="3" stroke-linecap="round"/><path fill="none" d="M202 72c-18-4-36-2-54 6M202 88c-18-4-36-2-54 6M202 104c-18-4-36-2-54 6" stroke="#bfe7d3" stroke-width="3" stroke-linecap="round"/><path d="M130 10l46 18-46 18-46-18z" fill="#1e3a8a"/><path d="M106 37v14c0 6 11 11 24 11s24-5 24-11V37l-24 9z" fill="#1e3a8a"/><path d="M176 28v20" stroke="#f5a524" stroke-width="4" stroke-linecap="round"/><circle cx="176" cy="52" r="5" fill="#f5a524"/><g transform="rotate(-38 222 112)"><rect x="196" y="105" width="52" height="13" rx="3" fill="#f5a524"/><rect x="236" y="105" width="12" height="13" fill="#f9a8b0"/><path d="M196 105l-12 6.5 12 6.5z" fill="#fde2b0"/><path d="M188 109l-4 2 4 2z" fill="#333"/></g><path d="M34 22l3 7 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z" fill="#f5a524"/><circle cx="232" cy="26" r="6" fill="#e8505b"/><circle cx="18" cy="96" r="4" fill="#7c5ce0"/></svg>',
 gov:'<svg viewBox="0 0 260 150" aria-hidden="true"><g fill="none" stroke="#c9a25a" stroke-width="2.5"><path d="M130 8l14 34 34 14-34 14-14 34-14-34-34-14 34-14z" fill="rgba(201,162,90,.12)"/><circle cx="130" cy="56" r="16"/></g><g fill="#f3e6c8"><rect x="46" y="104" width="168" height="8" rx="2"/><rect x="58" y="112" width="144" height="26" rx="2" fill="rgba(243,230,200,.18)" stroke="#c9a25a" stroke-width="2"/></g><g fill="#c9a25a"><path d="M72 104v-18l10-8 10 8v18zM114 104v-24l16-12 16 12v24zM168 104v-18l10-8 10 8v18z"/></g><g fill="#0b3b2e"><rect x="78" y="90" width="8" height="14" rx="4"/><rect x="124" y="84" width="12" height="20" rx="6"/><rect x="174" y="90" width="8" height="14" rx="4"/></g><path d="M64 124h132" stroke="#c9a25a" stroke-width="2" stroke-dasharray="4 5"/></svg>',
+aseer:'<svg viewBox="0 0 260 150" aria-hidden="true"><path d="M0 138h260" stroke="#3a1f14" stroke-width="3"/><path d="M20 138V70l24-16 24 16v68z" fill="#c7b2a1" stroke="#3a1f14" stroke-width="3"/><path d="M92 138V46l38-26 38 26v92z" fill="#f6f0e7" stroke="#3a1f14" stroke-width="3"/><path d="M192 138V78l24-16 24 16v60z" fill="#c7b2a1" stroke="#3a1f14" stroke-width="3"/><path d="M92 62h76M92 90h76M92 118h76M20 86h48M192 94h48" stroke="#3a1f14" stroke-width="2.5"/><path d="M100 62l8-10 8 10zM124 62l8-10 8 10zM148 62l8-10 8 10z" fill="#ef8122"/><path d="M100 90l8-10 8 10zM124 90l8-10 8 10zM148 90l8-10 8 10z" fill="#51b845"/><path d="M100 118l8-10 8 10zM148 118l8-10 8 10z" fill="#43a1d5"/><rect x="122" y="104" width="16" height="34" rx="8" fill="#3a1f14"/><path d="M28 86l8-10 8 10zM44 86l8-10 8 10z" fill="#da3f23"/><path d="M200 94l8-10 8 10zM216 94l8-10 8 10z" fill="#ef8122"/><rect x="38" y="102" width="12" height="18" rx="6" fill="#3a1f14"/><rect x="210" y="108" width="12" height="18" rx="6" fill="#3a1f14"/></svg>',
 biz:'<svg viewBox="0 0 260 150" aria-hidden="true"><rect x="70" y="46" width="120" height="84" rx="12" fill="rgba(212,175,95,.12)" stroke="#d4af5f" stroke-width="3"/><path d="M108 46v-10a8 8 0 0 1 8-8h28a8 8 0 0 1 8 8v10" fill="none" stroke="#d4af5f" stroke-width="3"/><path d="M70 82h120" stroke="#d4af5f" stroke-width="3"/><rect x="120" y="74" width="20" height="16" rx="3" fill="#d4af5f"/><path d="M206 120V84M220 120V64M234 120V96" stroke="#e8dcc0" stroke-width="6" stroke-linecap="round" opacity=".6"/><path d="M24 98l14-12 12 8 18-18" fill="none" stroke="#e8dcc0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".6"/></svg>',
 tech:'<svg viewBox="0 0 260 150" aria-hidden="true"><rect x="96" y="14" width="68" height="122" rx="14" fill="rgba(62,198,232,.1)" stroke="#3ec6e8" stroke-width="3"/><rect x="104" y="28" width="52" height="88" rx="4" fill="rgba(62,198,232,.12)"/><circle cx="130" cy="126" r="4" fill="#3ec6e8"/><path d="M118 72h24M130 60v24" stroke="#cfe9f2" stroke-width="4" stroke-linecap="round"/><path d="M40 60h40M50 80h30M180 60h40M180 80h30" stroke="#3ec6e8" stroke-width="3" stroke-linecap="round" opacity=".5"/></svg>'};
 const RT_TX={
 school:{badge:'شريكنا في دعم التعليم',sub:o=>'عرض خاص لطلاب ومنسوبي <b>'+esc(o.name)+'</b>',h:'هديتك تنتظرك 🎒',name:'اسم الطالب/ة أو المعلم/ة',phone:'رقم الجوال (واتساب)',phoneHint:'للطلاب: اكتب جوال ولي الأمر',org:'اسم المدرسة / الجامعة',btn:'سجّل واستلم هديتك',steps:['سجّل اسمك','يوصلك الكود بالواتساب','استلم هديتك من الفرع']},
 gov:{badge:'شراكة مجتمعية',sub:o=>'عرض حصري لمنسوبي <b>'+esc(o.name)+'</b>',h:'مزايا حصرية لكم',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:'اسم الجهة / الإدارة',btn:'تسجيل واستلام الكود',steps:['التسجيل','استلام الكود بالواتساب','الاستلام من الفرع']},
+aseer:{badge:'شراكة مجتمعية',sub:o=>'عرض حصري لمنسوبي <b>'+esc(o.name)+'</b>',h:'مزايا حصرية لكم',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:'الإدارة / البلدية',btn:'تسجيل واستلام الكود',steps:['التسجيل','استلام الكود بالواتساب','الاستلام من الفرع']},
 biz:{badge:'برنامج مزايا الموظفين',sub:o=>'مزايا حصرية لموظفي <b>'+esc(o.name)+'</b>',h:'مزاياك تنتظرك',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:'اسم الشركة',btn:'تسجيل واستلام الكود',steps:['سجّل','يوصلك الكود','استلم من الفرع']},
 tech:{badge:'عرض خاص',sub:o=>'عرض خاص لمنسوبي <b>'+esc(o.name)+'</b>',h:'هديتك تنتظرك',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:null,btn:'تسجيل واستلام الكود',steps:['سجّل','يوصلك الكود','استلم من الفرع']}};
+const rtLum=h=>{const m=String(h||'').match(/^#?([0-9a-f]{6})$/i);if(!m)return 1;const n=parseInt(m[1],16),r=(n>>16)&255,g=(n>>8)&255,b=n&255;return (0.2126*r+0.7152*g+0.0722*b)/255};
+function rtApply(org){const B=document.body;['rtc','rtbg','rtdk'].forEach(k=>delete B.dataset[k]);B.style.removeProperty('--rtc');B.style.removeProperty('--rtbg');if(!org)return;
+  if(/^#[0-9a-f]{6}$/i.test(org.color||'')){B.dataset.rtc='1';B.style.setProperty('--rtc',org.color)}
+  if(/^#[0-9a-f]{6}$/i.test(org.bg||'')){B.dataset.rtbg='1';B.style.setProperty('--rtbg',org.bg2&&/^#[0-9a-f]{6}$/i.test(org.bg2)?'linear-gradient(160deg,'+org.bg+','+org.bg2+')':org.bg);if(rtLum(org.bg)<.5)B.dataset.rtdk='1'}}
 const rtOf=org=>{const t=org&&org.theme;if(t&&RT_TX[t])return t;const sct=org&&org.sector;return sct==='school'?'school':sct==='gov'?'gov':'tech'};
 const SECTORS={school:'مدارس وجامعات',gov:'جهات حكومية',biz:'قطاع الأعمال'};
 const SECTOR_PILL={school:'p-s1',gov:'p-s2',biz:'p-s3'};
@@ -720,6 +766,9 @@ const LP_HOT=[
  {t:'صيانة الجوالات في الفرع',d:'شاشات، بطاريات، منافذ شحن',tag:'صيانة',ic:'tools',img:IMG.ip17,url:WA_MSG('السلام عليكم، أبغى صيانة جوال')}
 ];
 const LP_DEFAULT={
+  campaign:false,
+  genTitle:'كل ما يخص أجهزتك… في مكان واحد',
+  genSub:'أحدث الجوالات والبلايستيشن والبي سي والإكسسوارات، بالتقسيط المريح، وصيانة احترافية لكل أجهزتك. فرعين في أبها ومتجر إلكتروني يوصلك لين بابك.',
   audience:'فريق بصمة الاهتمام للاتصالات',
   heroTitle:'هدايا ومزايا حصرية لفريق بصمة الاهتمام',
   heroSub:'سجّل برقم جوالك واستلم كود هديتك على الواتساب، واستلمها من أقرب فرع لنا في أبها. أحدث الجوالات والبلايستيشن والبي سي بالتقسيط، وصيانة احترافية لكل أجهزتك.',
@@ -743,12 +792,12 @@ async function renderLanding(){
   '<div class="lp-nav-cta"><a class="lp-btn lp-btn-ghost" target="_blank" rel="noopener" href="'+esc(store)+'">المتجر</a>'+homeBtn+'</div></div></header>'+
   // HERO
   '<section class="lp-hero"><div class="lp-glow g1"></div><div class="lp-glow g2"></div><div class="lp-grid-bg"></div><div class="lp-wrap lp-hero-in">'+
-   '<div class="lp-hero-txt rv"><span class="lp-chip"><i></i>حصرياً لـ'+esc(L.audience)+'</span><h1>'+esc(L.heroTitle)+'</h1><p>'+esc(L.heroSub)+'</p>'+
-   '<div class="lp-hero-cta">'+(L.orgId?'<a class="lp-btn lp-btn-main" href="#reg-'+esc(L.orgId)+'">سجّل واستلم هديتك</a>':'<a class="lp-btn lp-btn-main" target="_blank" rel="noopener" href="'+WA_MSG('السلام عليكم، أنا من '+L.audience+' وأبغى أستفيد من العرض')+'">سجّل واستلم هديتك</a>')+'<a class="lp-btn lp-btn-glass" href="#" data-to="perks">وش العرض؟</a></div>'+
+   (L.campaign?'<div class="lp-hero-txt rv"><span class="lp-chip"><i></i>حصرياً لـ'+esc(L.audience)+'</span><h1>'+esc(L.heroTitle)+'</h1><p>'+esc(L.heroSub)+'</p>':'<div class="lp-hero-txt rv"><span class="lp-chip"><i></i>بصمة الاهتمام للاتصالات · أبها</span><h1>'+esc(L.genTitle||LP_DEFAULT.genTitle)+'</h1><p>'+esc(L.genSub||LP_DEFAULT.genSub)+'</p>')+
+   '<div class="lp-hero-cta">'+(!L.campaign?'<a class="lp-btn lp-btn-main" target="_blank" rel="noopener" href="'+esc(store)+'">تسوّق من المتجر</a><a class="lp-btn lp-btn-glass" href="#" data-to="services">خدماتنا</a>':(L.orgId?'<a class="lp-btn lp-btn-main" href="#reg-'+esc(L.orgId)+'">سجّل واستلم هديتك</a>':'<a class="lp-btn lp-btn-main" target="_blank" rel="noopener" href="'+WA_MSG('السلام عليكم، أنا من '+L.audience+' وأبغى أستفيد من العرض')+'">سجّل واستلم هديتك</a>')+'<a class="lp-btn lp-btn-glass" href="#" data-to="perks">وش العرض؟</a>')+'</div>'+
    '<div class="lp-badges"><span>'+lpI('card')+'تقسيط تابي وتمارا</span><span>'+lpI('truck')+'توصيل داخل أبها</span><span>'+lpI('shield')+'منتجات أصلية بالضمان</span></div></div>'+
    '<div class="lp-hero-art rv"><div class="lp-orbit"></div><div class="lp-card-img c1"><img src="'+IMG.b18max+'" alt="ايفون 18 برو ماكس عنابي"></div><div class="lp-card-img c2"><img src="'+IMG.b18pro+'" alt="ايفون 18 برو عنابي"></div><div class="lp-card-img c3"><img src="'+IMG.ps5b+'" alt="بلايستيشن 5"></div><a class="lp-float f1" target="_blank" rel="noopener" href="'+WA_MSG('السلام عليكم، أبغى أستفسر عن صيانة جهاز')+'">'+lpI('tools')+'<b>صيانة</b><small>تواصل واتساب</small></a><div class="lp-float f2">'+lpI('tag')+'<b>أفضل سعر</b><small>بجودة أصلية</small></div></div>'+
   '</div><div class="lp-brands"><div class="lp-marq"><span>Apple</span><span>Samsung</span><span>Honor</span><span>Xiaomi</span><span>OPPO</span><span>TECNO</span><span>Sony PlayStation</span><span>MASS</span><span>Apple</span><span>Samsung</span><span>Honor</span><span>Xiaomi</span><span>OPPO</span><span>TECNO</span><span>Sony PlayStation</span><span>MASS</span></div></div><div class="asiri-band"></div></section>'+
-  '<section class="lp-sec lp-perks" id="perks"><div class="lp-wrap"><div class="lp-head rv"><span class="lp-kicker">لـ'+esc(L.audience)+'</span><h2>كيف تستفيد من العرض؟</h2><p>ثلاث خطوات بسيطة، ولكل موظف بطاقة هدية شخصية خاصة فيه.</p></div>'+'<div class="lp-steps">'+[['1','سجّل بياناتك','اسمك ورقم جوالك فقط، وتطلع لك هديتك مباشرة.'],['2','توصلك البطاقة','بطاقة هديتك بالـ QR ورمز التسليم على الواتساب.'],['3','استلم من الفرع','اعرض البطاقة في فرع وسط البلد أو الحزام الدائري واستلم هديتك.']].map((x,i)=>'<div class="lp-step rv" style="--d:'+(i*90)+'ms"><span class="lp-step-n">'+x[0]+'</span><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>').join('')+'</div>'+'<div class="lp-perk-grid">'+[['tag','هدايا وخصومات حصرية','مزايا خاصة لفريق بصمة الاهتمام على الإكسسوارات والصيانة.'],['card','تقسيط بدون فوائد','أحدث الجوالات والأجهزة على دفعات عبر تابي وتمارا.'],['tools','أولوية في الصيانة','فحص وصيانة احترافية في الفرع أو صيانة متنقلة لبابك.'],['shield','أصلي وبالضمان','منتجات من وكلاء معتمدين وضمان الوكيل.']].map((x,i)=>'<div class="lp-perk rv" style="--d:'+(i*70)+'ms"><div class="lp-why-ic">'+lpI(x[0])+'</div><div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div></div>').join('')+'</div></div></section>'+
+  (L.campaign?'<section class="lp-sec lp-perks" id="perks"><div class="lp-wrap"><div class="lp-head rv"><span class="lp-kicker">لـ'+esc(L.audience)+'</span><h2>كيف تستفيد من العرض؟</h2><p>ثلاث خطوات بسيطة، ولكل موظف بطاقة هدية شخصية خاصة فيه.</p></div>'+'<div class="lp-steps">'+[['1','سجّل بياناتك','اسمك ورقم جوالك فقط، وتطلع لك هديتك مباشرة.'],['2','توصلك البطاقة','بطاقة هديتك بالـ QR ورمز التسليم على الواتساب.'],['3','استلم من الفرع','اعرض البطاقة في فرع وسط البلد أو الحزام الدائري واستلم هديتك.']].map((x,i)=>'<div class="lp-step rv" style="--d:'+(i*90)+'ms"><span class="lp-step-n">'+x[0]+'</span><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>').join('')+'</div>'+'<div class="lp-perk-grid">'+[['tag','هدايا وخصومات حصرية','مزايا خاصة لفريق بصمة الاهتمام على الإكسسوارات والصيانة.'],['card','تقسيط بدون فوائد','أحدث الجوالات والأجهزة على دفعات عبر تابي وتمارا.'],['tools','أولوية في الصيانة','فحص وصيانة احترافية في الفرع أو صيانة متنقلة لبابك.'],['shield','أصلي وبالضمان','منتجات من وكلاء معتمدين وضمان الوكيل.']].map((x,i)=>'<div class="lp-perk rv" style="--d:'+(i*70)+'ms"><div class="lp-why-ic">'+lpI(x[0])+'</div><div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div></div>').join('')+'</div></div></section>':'')+
   // ABOUT
   '<section class="lp-sec" id="about"><div class="lp-wrap lp-about"><div class="rv"><span class="lp-kicker">من نحن</span><h2>بصمة الاهتمام للاتصالات</h2><p class="lp-lead">'+esc(L.about)+'</p><div class="lp-about-pts"><div>'+lpI('medal')+'<b>خبرة ومعرفة</b><span>فريق متخصص يختار لك الأنسب لاحتياجك.</span></div><div>'+lpI('shield')+'<b>أصلي ومضمون</b><span>منتجات أصلية من وكلاء معتمدين.</span></div></div></div>'+
    '<div class="lp-about-art rv"><img src="'+IMG.b18max+'" alt="ايفون 18 برو ماكس"><div class="lp-stats">'+(stats.length?stats.map(s=>'<div><b data-count="'+(+s[0])+'">0</b><span>'+s[1]+'</span></div>').join(''):'<div><b>2</b><span>فروع في أبها</span></div>')+'</div></div></div></section>'+
@@ -849,6 +898,9 @@ async function sHatif(el){
 function sLanding(el){
   const L={...LP_DEFAULT,...((S.settings||{}).landing||{})};const ro=!can('settings.edit');
   el.innerHTML='<form class="card" id="lpf" style="max-width:760px"><h2>'+ic('store')+'الصفحة التعريفية (الرئيسية)</h2><p class="small muted">هذي الصفحة يشوفها أي أحد يفتح bstelecom2.com بدون تسجيل دخول.</p>'+
+  '<label class="f"><span>العنوان الرئيسي (الواجهة العامة)</span><input type="text" name="gt" value="'+esc(L.genTitle||LP_DEFAULT.genTitle)+'"'+(ro?' disabled':'')+'></label>'+
+  '<label class="f"><span>الوصف تحت العنوان (الواجهة العامة)</span><textarea name="gs"'+(ro?' disabled':'')+'>'+esc(L.genSub||LP_DEFAULT.genSub)+'</textarea></label>'+
+  '<label class="chk" style="margin:6px 0 10px"><input type="checkbox" name="camp" '+(L.campaign?'checked':'')+(ro?' disabled':'')+'> تشغيل حملة لجهة معيّنة على الواجهة الرئيسية (بدلاً من الواجهة العامة)</label>'+
   '<div class="grid two"><label class="f"><span>الجهة المستهدفة (تظهر في الإعلان)</span><input type="text" name="aud" value="'+esc(L.audience)+'"'+(ro?' disabled':'')+'></label><label class="f"><span>زر «سجّل واستلم هديتك» يفتح رابط تسجيل</span><select name="org"'+(ro?' disabled':'')+'><option value="">واتساب (بدون جهة)</option>'+(S.orgs||[]).map(o=>'<option value="'+esc(o.id)+'" '+(o.id===L.orgId?'selected':'')+'>'+esc(o.name)+'</option>').join('')+'</select></label></div>'+
   '<label class="f"><span>العنوان الرئيسي</span><input type="text" name="t" value="'+esc(L.heroTitle)+'"'+(ro?' disabled':'')+'></label>'+
   '<label class="f"><span>الوصف تحت العنوان</span><textarea name="s"'+(ro?' disabled':'')+'>'+esc(L.heroSub)+'</textarea></label>'+
@@ -856,14 +908,14 @@ function sLanding(el){
   '<label class="f"><span>الإنجازات (كل إنجاز في سطر)</span><textarea name="ach" style="min-height:150px"'+(ro?' disabled':'')+'>'+esc((L.achievements||[]).join('\n'))+'</textarea></label>'+
   (ro?'<div class="small muted">عرض فقط.</div>':'<div class="row"><button class="btn" type="submit">حفظ</button><a class="btn sec" href="#" target="_blank">معاينة الصفحة</a></div>')+'</form>';
   const f=$('#lpf',el);
-  f.onsubmit=async e=>{e.preventDefault();if(ro)return;try{await saveSettings({landing:{audience:f.aud.value.trim()||LP_DEFAULT.audience,orgId:f.org.value,heroTitle:f.t.value.trim()||LP_DEFAULT.heroTitle,heroSub:f.s.value.trim()||LP_DEFAULT.heroSub,about:f.a.value.trim()||LP_DEFAULT.about,achievements:f.ach.value.split('\n').map(x=>x.trim()).filter(Boolean)}});PUB=null;toast('تم الحفظ')}catch(x){toast('ما تم الحفظ')}};
+  f.onsubmit=async e=>{e.preventDefault();if(ro)return;try{await saveSettings({landing:{campaign:f.camp.checked,genTitle:f.gt.value.trim()||LP_DEFAULT.genTitle,genSub:f.gs.value.trim()||LP_DEFAULT.genSub,audience:f.aud.value.trim()||LP_DEFAULT.audience,orgId:f.org.value,heroTitle:f.t.value.trim()||LP_DEFAULT.heroTitle,heroSub:f.s.value.trim()||LP_DEFAULT.heroSub,about:f.a.value.trim()||LP_DEFAULT.about,achievements:f.ach.value.split('\n').map(x=>x.trim()).filter(Boolean)}});PUB=null;toast('تم الحفظ')}catch(x){toast('ما تم الحفظ')}};
 }
 
 function route(){
   const h=location.hash.replace('#','');
   $$('.modal-bg').forEach(m=>m.remove());
   document.body.classList.toggle('lp-body',h===''||h==='home');
-  if(!h.startsWith('reg-'))delete document.body.dataset.rt;
+  if(!h.startsWith('reg-')){delete document.body.dataset.rt;rtApply(null)}
   if(h.startsWith('reg-'))return renderRegister(h.slice(4));
   if(OF.recovery)return renderSetPassword();
   if(/access_token|error_description|type=/.test(h)){history.replaceState(null,'',location.pathname+(OF.session?'#login':'#'));return route()}
@@ -871,7 +923,7 @@ function route(){
   if(!OF.session)return renderLogin();
   const isStaffUser=isOwner||!!(staffMe&&staffMe.active!==false);
   const home=()=>isStaffUser?((isOwner||(isPanelUser()&&!can('deliver.view')))?'admin':'staff'):'account';
-  if(h==='login'){location.hash=home();return}
+  if(h==='login'){location.hash='';return}
   if(!isStaffUser)return (h==='staff'||h==='join')?renderJoin():renderAccount();
   if(!isOwner&&staffMe&&staffMe.mustChangePw)return renderSetPassword(true);
   if(h==='account'){location.hash=home();return}
@@ -897,7 +949,7 @@ function shell(active,inner){
   const who=brChip+(!isOwner&&staffMe?'<div class="small" style="opacity:.85">'+ic('user')+''+esc(staffMe.name||'')+' · '+(ROLES[staffMe.role]||'')+'</div>':'');
   const sw=who+(isPanelUser()&&(isOwner||staffMe)&&can('deliver.view')?'<div class="switch"><a href="#admin" class="'+(active==='admin'?'on':'')+'">لوحة التحكم</a><a href="#staff" class="'+(active==='staff'?'on':'')+'">واجهة الموظف</a></div>':'');
   const out=OF.session?'<a href="#" id="logoutBtn" class="small" style="color:#fff;opacity:.8;text-decoration:none;margin-inline-start:8px" onclick="sessionStorage.clear();OF.sb.auth.signOut().then(()=>{location.hash=\'\';location.reload()});return false">خروج</a>':'';
-  return '<header class="top"><div class="wrap"><a href="#" class="brand" style="color:#fff;text-decoration:none"><div class="logo">'+LOGO(40)+'</div><div>بصمة الاهتمام للاتصالات<small>نظام عروض الجهات</small></div></a><div class="spacer"></div>'+sw+out+'</div></header><div class="wrap">'+inner+'</div>';
+  return '<header class="top"><div class="wrap"><a href="#" class="brand" style="color:#fff;text-decoration:none"><div class="logo">'+LOGO(40)+'</div><div>بصمة الاهتمام للاتصالات<small>نظام عروض الجهات</small></div></a><div class="spacer"></div>'+sw+'<a href="#" class="small" style="color:#fff;opacity:.9;text-decoration:none;margin-inline-start:10px;border:1px solid rgba(255,255,255,.35);border-radius:8px;padding:5px 10px">الواجهة الرئيسية</a>'+out+'</div></header><div class="wrap">'+inner+'</div>';
 }
 
 // ---------- subscriptions (admin) ----------
@@ -962,6 +1014,8 @@ function aHome(el){
 
 // ----- orgs -----
 let editOrg=null;
+let CZ_LOGO;
+function czShrink(file){return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,400/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/png'))};im.onerror=no;im.src=r.result};r.onerror=no;r.readAsDataURL(file)})}
 function aOrgs(el){
   const o=editOrg?byId(S.orgs,editOrg)||{}:{};
   const sec=o.sector||'school';
@@ -971,6 +1025,12 @@ function aOrgs(el){
   '<label class="f"><span>اسم الجهة</span><input type="text" name="name" required value="'+esc(o.name||'')+'" placeholder="مثال: مدرسة النور الثانوية"></label>'+
   '<label class="f"><span>القطاع</span><select name="sector">'+Object.entries(SECTORS).map(([k,v])=>'<option value="'+k+'" '+(k===sec?'selected':'')+'>'+v+'</option>').join('')+'</select></label>'+
   '<label class="f"><span>شكل صفحة التسجيل للجهة</span><select name="theme">'+Object.entries(RT_NAMES).map(([k,v])=>'<option value="'+k+'" '+(k===(o.theme||'')?'selected':'')+'>'+v+'</option>').join('')+'</select><small class="muted" style="display:block;margin-top:4px">منسوبي الجهة يشوفون صفحة التسجيل بهالشكل. "تلقائي": المدارس بشكل المدارس، والحكومية بالشكل الرسمي.</small></label>'+
+  '<div class="cz-box"><h3 style="margin:0 0 4px">'+ic('gift')+'تخصيص واجهة الجهة <span class="small muted">(اختياري)</span></h3>'+
+   '<div class="cz-row"><label class="chk" style="margin:0"><input type="checkbox" name="czc" '+(o.color?'checked':'')+'> لون رئيسي خاص (الزر والعناوين)</label><input type="color" name="color" value="'+esc(o.color||'#0a7896')+'"></div>'+
+   '<div class="cz-row"><label class="chk" style="margin:0"><input type="checkbox" name="czb" '+(o.bg?'checked':'')+'> خلفية خاصة</label><input type="color" name="bg" value="'+esc(o.bg||'#0a3c4f')+'"><span class="small muted">مع تدرّج إلى</span><input type="color" name="bg2" value="'+esc(o.bg2||o.bg||'#0a3c4f')+'"><label class="chk" style="margin:0"><input type="checkbox" name="czb2" '+(o.bg2?'checked':'')+'> تدرّج</label></div>'+
+   '<div class="cz-row"><span>شعار الجهة</span>'+(o.logo?'<img class="cz-logo" id="czLogoImg" src="'+esc(o.logo)+'" alt="">':'<img class="cz-logo hide" id="czLogoImg" alt="">')+'<label class="btn sec sm" style="margin:0">رفع شعار<input type="file" id="czLogo" accept="image/*" class="hide"></label><button type="button" class="btn sec sm'+(o.logo?'':' hide')+'" id="czLogoDel">شيل الشعار</button></div>'+
+   '<small class="muted">يطلع شعار الجهة جنب شعارنا في صفحة التسجيل. ارفع الشعار الرسمي اللي عطتكم إياه الجهة.</small>'+
+   (editOrg?'<div class="cz-row"><a class="btn sec sm" target="_blank" rel="noopener" href="#reg-'+esc(editOrg)+'">معاينة صفحة الجهة</a><span class="small muted">احفظ أول عشان تشوف التعديل</span></div>':'')+'</div>'+
   '<label class="f"><span>الاتفاقية (العرض المطبّق)</span><select name="agreementId" id="agSel">'+(agOpts(sec)||'<option value="">— أضف اتفاقية لهذا القطاع أولاً —</option>')+'</select></label>'+
   '<div class="grid two"><label class="f"><span>اسم المسؤول</span><input type="text" name="contactName" value="'+esc(o.contactName||'')+'"></label><label class="f"><span>جوال المسؤول</span><input type="tel" name="contactPhone" value="'+esc(localPhone(o.contactPhone||''))+'" placeholder="05xxxxxxxx"></label></div>'+
   '<div style="background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px"><h3>'+ic('store')+'توزيع العملاء على الفروع</h3><label class="f"><span>طريقة التوزيع</span><select name="dmode">'+Object.entries(DIST_MODES).map(([k,v])=>'<option value="'+k+'" '+(((o.dist||{}).mode||'any')===k?'selected':'')+'>'+v+'</option>').join('')+'</select></label><div id="dBox"></div><label class="chk" style="margin:8px 0 0"><input type="checkbox" name="dstrict" '+((o.dist||{}).strict===false?'':'checked')+'> التسليم فقط في الفرع المخصص للعميل (المشرف يقدر ينقله)</label></div>'+
@@ -985,7 +1045,10 @@ function aOrgs(el){
     '<div class="small muted" style="margin-top:6px">الاتفاقية: '+esc(a?a.name:'—')+(a&&isExpired(a)?' <span class="pill p-bad">منتهية</span>':'')+' · '+cs.length+' مسجّل · '+g+' استلموا'+(org.active===false?' · <span class="pill p-bad">الرابط موقوف</span>':'')+(org.restrict?' · <span class="pill p-s1">قائمة معتمدة ('+(org.rosterCount||0)+')</span>':'')+'</div>'+distSummaryHtml(org)+
     '<div class="link"><input type="text" readonly value="'+esc(link)+'"><button class="btn sec sm" data-copy="'+esc(link)+'">نسخ</button></div>'+
     '<div class="row" style="margin-top:10px"><button class="btn sec sm" data-qr="'+org.id+'">QR الرابط</button>'+(org.contactPhone?'<a class="btn wa sm" target="_blank" rel="noopener" href="'+esc(waLink(org.contactPhone,contactMsg))+'">إرسال للمسؤول</a>':'')+''+(can('orgs.edit')?'<button class="btn sec sm" data-edit="'+org.id+'">تعديل</button><button class="btn sec sm" data-toggle="'+org.id+'">'+(org.active===false?'تفعيل الرابط':'إيقاف الرابط')+'</button>':'')+(can('orgs.delete')?'<button class="btn bad sm" data-odel="'+org.id+'">حذف</button>':'')+'<a class="btn sec sm" href="#reg-'+org.id+'">معاينة</a></div></div>'}).join('')||'<div class="card empty">ما فيه جهات بعد.</div>')+'</div>';
-  const f=$('#orgForm',el);
+  const f=$('#orgForm',el);CZ_LOGO=undefined;
+  const czIn=$('#czLogo',el),czImg=$('#czLogoImg',el),czDel=$('#czLogoDel',el);
+  if(czIn)czIn.onchange=async()=>{const fl=czIn.files&&czIn.files[0];if(!fl)return;try{CZ_LOGO=await czShrink(fl);czImg.src=CZ_LOGO;czImg.classList.remove('hide');czDel.classList.remove('hide')}catch(e){toast('ما قدرت أقرأ الصورة')}czIn.value=''};
+  if(czDel)czDel.onclick=()=>{CZ_LOGO='';czImg.classList.add('hide');czDel.classList.add('hide')};
   const parsePhones=t=>[...new Set((toLatin(t).match(/(?:\+?966|0)?5\d{8}/g)||[]).map(normPhone).filter(Boolean))];
   const rc=()=>{$('#rcount',el).textContent=parsePhones(f.roster.value).length+' رقم'};
   let drows=distRows(o),dsingle=(o.dist||{}).branch||(branchList()[0]||{}).name||'';const dcnt=o.id?orgCounts(o.id):{};
@@ -1009,7 +1072,7 @@ function aOrgs(el){
   f.onsubmit=async e=>{e.preventDefault();const name=f.name.value.trim();if(!name)return;const cp=f.contactPhone.value.trim();const cpn=cp?normPhone(cp):'';if(cp&&!cpn){toast('رقم المسؤول غير صحيح');return}
     const phones=parsePhones(f.roster.value);if(f.restrict.checked&&!phones.length){toast('أضف أرقام القائمة المعتمدة');return}
     const dmode=f.dmode.value;if(['fill','split','choose'].includes(dmode)&&!drows.some(r=>r.on)){toast('حدد فرع واحد على الأقل للتوزيع');return}
-    const body={name,sector:f.sector.value,theme:f.theme.value||'',agreementId:f.agreementId.value||'',contactName:f.contactName.value.trim(),contactPhone:cpn||'',restrict:f.restrict.checked,rosterCount:f.restrict.checked?phones.length:0,dist:{mode:dmode,branch:dsingle,rows:drows.map(r=>({name:r.name,on:!!r.on,cap:+r.cap||0,weight:+r.weight||0})),strict:f.dstrict.checked}};
+    const body={name,sector:f.sector.value,theme:f.theme.value||'',color:f.czc.checked?f.color.value:'',bg:f.czb.checked?f.bg.value:'',bg2:f.czb.checked&&f.czb2.checked?f.bg2.value:'',logo:CZ_LOGO===undefined?(o.logo||''):CZ_LOGO,agreementId:f.agreementId.value||'',contactName:f.contactName.value.trim(),contactPhone:cpn||'',restrict:f.restrict.checked,rosterCount:f.restrict.checked?phones.length:0,dist:{mode:dmode,branch:dsingle,rows:drows.map(r=>({name:r.name,on:!!r.on,cap:+r.cap||0,weight:+r.weight||0})),strict:f.dstrict.checked}};
     try{const id=editOrg||rid(6);if(f.restrict.checked||editOrg)await db.doc('rosters/'+id).set({phones:f.restrict.checked?phones:[]});if(editOrg){await db.doc('orgs/'+editOrg).update(body);toast('تم الحفظ')}else{await db.doc('orgs/'+id).set({...body,active:true,createdAt:nowISO()});toast('تم إنشاء الجهة والرابط')}editOrg=null;document.activeElement&&document.activeElement.blur();aOrgs(el)}catch(err){toast('ما تم الحفظ: '+(err.code||''))}};
   $$('[data-copy]',el).forEach(b=>b.onclick=()=>copy(b.dataset.copy));
   $$('[data-edit]',el).forEach(b=>b.onclick=()=>{editOrg=b.dataset.edit;aOrgs(el);window.scrollTo({top:0,behavior:'smooth'})});
@@ -1550,8 +1613,9 @@ async function renderRegister(orgId){
   let info=null;try{const r=await OF.sb.rpc('of_public_org',{p_org:orgId});info=r.data}catch(e){}
   const org=info&&info.org,ag=info&&info.agreement;
   if(info&&info.settings)S.settings=Object.assign({},S.settings||{},info.settings);
-  const rt=org?rtOf(org):'tech',T=RT_TX[rt];document.body.dataset.rt=rt;
-  const head='<div class="reghead"><div style="margin:10px 0 6px">'+LOGOF(70,true)+'</div>'+(org?'<p class="sub">'+T.sub(org)+'</p>':'')+'</div>'+(org?'<div class="rt-hero">'+RT_SVG[rt]+'<span class="rt-badge">'+ic('gift',14)+' '+T.badge+'</span></div>':'');
+  const rt=org?rtOf(org):'tech',T=RT_TX[rt];document.body.dataset.rt=rt;rtApply(org);
+  const plogo=org&&/^(data:image\/|https:\/\/)/.test(org.logo||'')?'<span class="rt-x">×</span><img class="rt-plogo" src="'+esc(org.logo)+'" alt="'+esc(org.name)+'">':'';
+  const head='<div class="reghead"><div class="rt-logos" style="margin:10px 0 6px">'+LOGOF(70,true)+plogo+'</div>'+(org?'<p class="sub">'+T.sub(org)+'</p>':'')+'</div>'+(org?'<div class="rt-hero">'+RT_SVG[rt]+'<span class="rt-badge">'+ic('gift',14)+' '+T.badge+'</span></div>':'');
   const back=OF.session?'<p style="text-align:center"><a href="#admin" class="small">← رجوع للوحة التحكم</a></p>':'';
   if(!org){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">الرابط غير صحيح أو انحذف.</div>'+back+'</div>';return}
   const pre=pickBranch(org,info.counts||{},null);
