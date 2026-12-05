@@ -1161,6 +1161,8 @@ function renderBranchPick(){
   $$('[data-pickbr]').forEach(b=>b.onclick=()=>{lsSet('bs_branch',b.dataset.pickbr);ssSet('bs_br_ok','1');route()});
 }
 function changeBranch(){ssSet("bs_br_ok",null);route()}window.changeBranch=changeBranch;
+const PF_TIC={home:'home',orgs:'building',agreements:'gift',customers:'users',campaigns:'megaphone',requests:'note',tickets:'ticket',settings:'gear'};
+function pfTabSet(k,l,n){const b=$('nav.tabs [data-tab="'+k+'"]');if(!b)return;b.dataset.label=l;b.innerHTML=ic(PF_TIC[k]||'note',18)+'<span>'+esc(l)+'</span>'+(n?'<b class="pf-badge">'+n+'</b>':'')}
 function pfSignOut(){sessionStorage.clear();OF.sb.auth.signOut().then(()=>{location.hash='';location.reload()})}window.pfSignOut=pfSignOut;
 function pfNav(x){const a=document.querySelector('.pf-app');if(a)a.classList.toggle('nav-open',x)}window.pfNav=pfNav;
 function shell(active,inner,nav,title){
@@ -1187,9 +1189,9 @@ function startSubs(){
   db.collection('customers').onSnapshot(async s=>{S.customers=s.docs.map(d=>({id:d.id,...d.data()}));S.loaded.c=true;done();rerender();
     if(isOwner){for(const c of S.customers){if(!(OF.pins&&OF.pins[c.id])&&!pinFilled.has(c.id)){pinFilled.add(c.id);try{const r=await OF.sb.rpc('of_new_pin',{p_code:c.id});if(r.data)OF.pins[c.id]=r.data}catch(e){}}}}},err);
   db.collection('staff').onSnapshot(s=>{S.staff=s.docs.map(d=>({id:d.id,...d.data()}));rerender()},err);
-  if(can('staff.view'))db.collection('staffRequests').onSnapshot(s=>{S.staffReqs=s.docs.map(d=>({id:d.id,...d.data()}));const n=S.staffReqs.filter(r=>r.status==='pending').length;const b=$('[data-tab="settings"]');if(b)b.textContent='الإعدادات'+(n?' ('+n+')':'');rerender()},err);
-  db.collection('tickets').onSnapshot(s=>{S.tickets=s.docs.map(d=>({id:d.id,...d.data()}));const n=S.tickets.filter(t=>t.status==='open').length;const b=$('[data-tab="tickets"]');if(b)b.textContent='الطلبات'+(n?' ('+n+')':'');rerender()},err);
-  if(can('requests.view'))db.collection('serviceRequests').onSnapshot(s=>{S.requests=s.docs.map(d=>({id:d.id,...d.data()}));const n=S.requests.filter(r=>(r.status||'new')==='new').length;const b=$('[data-tab="requests"]');if(b)b.textContent='طلبات الخدمة'+(n?' ('+n+')':'');rerender()},err);
+  if(can('staff.view'))db.collection('staffRequests').onSnapshot(s=>{S.staffReqs=s.docs.map(d=>({id:d.id,...d.data()}));const n=S.staffReqs.filter(r=>r.status==='pending').length;pfTabSet('settings','الإعدادات',n);rerender()},err);
+  db.collection('tickets').onSnapshot(s=>{S.tickets=s.docs.map(d=>({id:d.id,...d.data()}));const n=S.tickets.filter(t=>t.status==='open').length;pfTabSet('tickets','الطلبات',n);rerender()},err);
+  if(can('requests.view'))db.collection('serviceRequests').onSnapshot(s=>{S.requests=s.docs.map(d=>({id:d.id,...d.data()}));const n=S.requests.filter(r=>(r.status||'new')==='new').length;pfTabSet('requests','طلبات الخدمة',n);rerender()},err);
   db.collection('deliveries').onSnapshot(s=>{S.deliveries=s.docs.map(d=>({id:d.id,...d.data()}));rerender()},err);
   db.doc('settings/main').onSnapshot(s=>{S.settings=s.exists?s.data():{};S.loaded.s=true;rerender()},err);
 }
@@ -1202,7 +1204,7 @@ function renderAdmin(){
   const reqN=(S.staffReqs||[]).filter(r=>r.status==='pending').length;
   let tabs=[['home','الرئيسية'],['orgs','الجهات والروابط'],['agreements','الاتفاقيات والهدايا'],['customers','العملاء'],['campaigns','الحملات'],['requests','طلبات الخدمة'+((S.requests||[]).filter(r=>(r.status||'new')==='new').length?' ('+S.requests.filter(r=>(r.status||'new')==='new').length+')':'')],['tickets','الطلبات'+((S.tickets||[]).filter(t=>t.status==='open').length?' ('+S.tickets.filter(t=>t.status==='open').length+')':'')],['settings','الإعدادات'+(reqN?' ('+reqN+')':'')]];
   if(!isOwner){const allow={home:can('home.view'),orgs:can('orgs.view'),agreements:can('agreements.view'),customers:can('customers.view'),campaigns:can('campaigns.view'),tickets:can('tickets.view'),requests:can('requests.view'),settings:canAny('staff.view','branches.view','settings.view')};tabs=tabs.filter(t=>allow[t[0]]);if(!tabs.some(t=>t[0]===adminTab))adminTab=(tabs[0]||['home'])[0]}
-  const TIC={home:'home',orgs:'building',agreements:'gift',customers:'users',campaigns:'megaphone',requests:'note',tickets:'ticket',settings:'gear'};
+  const TIC=PF_TIC;
   const lab=t=>{const m=String(t[1]).match(/^(.*?)\s*\((\d+)\)$/);return m?[m[1],m[2]]:[t[1],'']};
   const nav='<nav class="tabs pf-nav">'+tabs.map(t=>{const [l,n]=lab(t);return '<button data-tab="'+t[0]+'" data-label="'+esc(l)+'" class="'+(adminTab===t[0]?'on':'')+'">'+ic(TIC[t[0]]||'note',18)+'<span>'+esc(l)+'</span>'+(n?'<b class="pf-badge">'+n+'</b>':'')+'</button>'}).join('')+'</nav>';
   const cur=tabs.find(t=>t[0]===adminTab);
