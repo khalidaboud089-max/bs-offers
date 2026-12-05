@@ -781,6 +781,7 @@ body[data-rt=edu] .ed-prog{background:rgba(255,255,255,.07)}
 body:not([data-rtdk]):not([data-rt=aseer]):not([data-rt=edu]):not([data-rt=tech]) .rg-nav a{color:#334155}
 @media (max-width:880px){.as-nav{gap:0}.as-nav a{font-size:12.5px;padding:6px 8px}.as-nav a:nth-child(3){display:none}}
 @media (max-width:420px){.as-top{flex-wrap:wrap;gap:10px;justify-content:center!important}}
+body[data-rt] .as-am.as-raw{filter:none!important;height:56px}@media (max-width:880px){body[data-rt] .as-am.as-raw{height:42px}}
 </style>
 </head>
 <body>
@@ -1927,7 +1928,7 @@ async function renderRegister(arg){
   const rt=org?rtOf(org):'tech',T=RT_TX[rt];document.body.dataset.rt=rt;rtApply(org);
   const plogo=org&&/^(data:image\/|https:\/\/)/.test(org.logo||'')?'<span class="rt-x">×</span><img class="rt-plogo" src="'+esc(org.logo)+'" alt="'+esc(org.name)+'">':'';
   let head='<div class="reghead"><div class="rt-logos" style="margin:10px 0 6px">'+LOGOF(70,true)+plogo+'</div>'+(org?'<p class="sub">'+T.sub(org)+'</p>':'')+'</div>'+(org?'<div class="rt-hero">'+RT_SVG[rt]+'<span class="rt-badge">'+ic('gift',14)+' '+T.badge+'</span></div>':'');
-  if(org&&rt==='aseer'){const am=/^(data:image\/|https:\/\/)/.test(org.logo||'')?org.logo:'';head='<div class="as-top"><div class="as-logos">'+(am?'<img class="as-am" src="'+esc(am)+'" alt="'+esc(org.name)+'"><i class="as-div" aria-hidden="true"></i>':'')+LOGOF(50,true)+'</div>'+'<nav class="as-nav"><a href="#">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#branches">فروعنا</a></nav>'+'</div><div class="as-hero"><span class="as-kicker">'+ic('gift',15)+' عرض حصري</span><h1>مزايا وهدايا لمنسوبي<span>'+esc(org.name)+'</span></h1><p>سجّل بياناتك وتوصلك بطاقة هديتك على الواتساب فوراً، واستلمها من أي فرع من فروع بصمة الاهتمام للاتصالات في أبها.</p></div>'}
+  if(org&&rt==='aseer'){let am=/^(data:image\/|https:\/\/)/.test(org.logo||'')?org.logo:'';const amW=/ars\.gov\.sa\/WebsiteStyle\/Image\/Asset/.test(am);if(amW)am='https://ars.gov.sa/WebsiteStyle/Image/Whiteelog.png';head='<div class="as-top"><div class="as-logos">'+(am?'<img class="as-am'+(amW?' as-raw':'')+'" src="'+esc(am)+'" alt="'+esc(org.name)+'"><i class="as-div" aria-hidden="true"></i>':'')+LOGOF(50,true)+'</div>'+'<nav class="as-nav"><a href="#">الرئيسية</a><a href="#about">من نحن</a><a href="#services">خدماتنا</a><a href="#branches">فروعنا</a></nav>'+'</div><div class="as-hero"><span class="as-kicker">'+ic('gift',15)+' عرض حصري</span><h1>مزايا وهدايا لمنسوبي<span>'+esc(org.name)+'</span></h1><p>سجّل بياناتك وتوصلك بطاقة هديتك على الواتساب فوراً، واستلمها من أي فرع من فروع بصمة الاهتمام للاتصالات في أبها.</p></div>'}
   const SL=org&&Array.isArray(org.schools)?org.schools.filter(x=>x&&x.active!==false):[];const hasSch=!!(org&&Array.isArray(org.schools)&&org.schools.length);
   const sch=hasSch&&schId?SL.find(x=>x.id===schId)||null:null;const schBad=hasSch&&schId&&!sch;
   if(org&&rt==='edu'){const ml=/^(data:image\/|https:\/\/)/.test(org.logo||'')?org.logo:'';const meta=sch?[SCH_G[sch.g]||'',sch.stage||'',sch.district?'حي '+sch.district:''].filter(Boolean).join(' · '):'';
