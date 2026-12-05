@@ -514,20 +514,29 @@ body[data-rt=tech] .rt-steps div{background:rgba(255,255,255,.05);border:1px sol
 body[data-rt=tech] .rt-steps b{background:linear-gradient(135deg,#3ec6e8,#1d6a88);color:#fff}
 body[data-rt=tech] .rt-hint{color:#1d6a88}
 /* عسيري (لهوية أمانة منطقة عسير): بني غامق ورملي مع مثلثات ملوّنة من النقش العسيري */
-body[data-rt=aseer]:has(.wrap.reg){background:#f6f0e7 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg opacity='.5'%3E%3Cpath d='M8 30l8-14 8 14z' fill='%23ef8122' fill-opacity='.35'/%3E%3Cpath d='M56 22l8-14 8 14z' fill='%2351b845' fill-opacity='.3'/%3E%3Cpath d='M32 78l8-14 8 14z' fill='%23da3f23' fill-opacity='.3'/%3E%3Cpath d='M76 70l8-14 8 14z' fill='%2343a1d5' fill-opacity='.3'/%3E%3C/g%3E%3C/svg%3E") repeat!important;min-height:100vh}
-body[data-rt=aseer]:has(.wrap.reg)::before{content:'';display:block;position:fixed;inset:0 0 auto 0;height:14px;background:repeating-linear-gradient(90deg,#3a1f14 0 18px,#c7b2a1 18px 22px,#ef8122 22px 30px,#3a1f14 30px 34px,#51b845 34px 42px,#c7b2a1 42px 46px,#da3f23 46px 54px,#3a1f14 54px 58px,#43a1d5 58px 66px)!important;mask-image:none!important;z-index:2}
-body[data-rt=aseer] .wrap.reg .reghead .bsl{filter:none}
-body[data-rt=aseer] .wrap.reg .reghead .sub,body[data-rt=aseer] .wrap.reg .reghead .sub b{color:#3a1f14!important}
-body[data-rt=aseer] .wrap.reg>p a{color:#7a4a32!important}
-body[data-rt=aseer] .wrap.reg>.card{border:2px solid #3a1f14;border-radius:4px 22px 4px 22px;box-shadow:8px 8px 0 #c7b2a1,0 24px 50px rgba(58,31,20,.15)}
-body[data-rt=aseer] .wrap.reg h2{color:#3a1f14}
-body[data-rt=aseer] .wrap.reg #rbtn{background:#3a1f14;color:#f6f0e7;border:none;border-radius:4px 16px 4px 16px;box-shadow:0 10px 22px rgba(58,31,20,.3)}
-body[data-rt=aseer] .wrap.reg input:focus{border-color:#3a1f14!important;box-shadow:0 0 0 3px rgba(199,178,161,.5)!important}
-body[data-rt=aseer] .rt-badge{background:#3a1f14;color:#f6f0e7}
-body[data-rt=aseer] .rt-steps div{background:#fff;border:2px solid #c7b2a1;color:#3a1f14;border-radius:4px 14px 4px 14px}
-body[data-rt=aseer] .rt-steps div:nth-child(1) b{background:#ef8122;color:#fff}body[data-rt=aseer] .rt-steps div:nth-child(2) b{background:#51b845;color:#fff}body[data-rt=aseer] .rt-steps div:nth-child(3) b{background:#43a1d5;color:#fff}
-body[data-rt=aseer] .rt-hint{color:#7a4a32}
-body[data-rt=aseer] .rd-hero{background:linear-gradient(135deg,#3a1f14,#6b3d28 65%,#c7b2a1)!important}
+body[data-rt=aseer]:has(.wrap.reg){font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;background:linear-gradient(180deg,rgba(40,22,14,.80),rgba(59,32,22,.92)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cpath d='M30 4L56 30L30 56L4 30Z' fill='none' stroke='%23d4af91' stroke-opacity='.10'/%3E%3C/svg%3E"),linear-gradient(160deg,#3b2016,#5b3623 60%,#7a4d35)!important;background-attachment:fixed!important;min-height:100vh}
+body[data-rt=aseer]:has(.wrap.reg)::before{display:none!important}
+body[data-rt=aseer] .wrap.reg,body[data-rt=aseer] .wrap.reg input,body[data-rt=aseer] .wrap.reg button{font-family:'IBM Plex Sans Arabic',system-ui,sans-serif}
+body[data-rt=aseer] .wrap.reg .reghead{background:#fff;border-radius:14px;padding:12px 16px 8px;margin-top:14px;border-top:4px solid #3b2016;box-shadow:0 14px 34px rgba(0,0,0,.28)}
+body[data-rt=aseer] .wrap.reg .reghead .bsl{filter:none!important}
+body[data-rt=aseer] .wrap.reg .reghead .sub,body[data-rt=aseer] .wrap.reg .reghead .sub b{color:#3b2016!important}
+body[data-rt=aseer] .rt-hero svg{display:none}
+body[data-rt=aseer] .rt-badge{background:rgba(212,175,145,.16)!important;color:#f3e8de!important;border:1px solid rgba(212,175,145,.55)!important;border-radius:6px!important}
+body[data-rt=aseer] .rt-steps div{background:rgba(255,255,255,.09)!important;border:1px solid rgba(212,175,145,.35);color:#f6efe8!important;border-radius:10px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+body[data-rt=aseer] .rt-steps b{background:#d4af91!important;color:#3b2016!important}
+body[data-rt=aseer] .wrap.reg>.card{border:none!important;border-top:5px solid #3b2016!important;border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+body[data-rt=aseer] .wrap.reg h2{color:#3b2016!important;font-weight:700}
+body[data-rt=aseer] .wrap.reg h2 svg{color:#a37956!important}
+body[data-rt=aseer] .wrap.reg label.f>span{color:#3b2016;font-weight:600}
+body[data-rt=aseer] .wrap.reg input{border-color:#e2d5c8;border-radius:8px}
+body[data-rt=aseer] .wrap.reg input:focus{border-color:#a37956!important;box-shadow:0 0 0 3px rgba(212,175,145,.45)!important}
+body[data-rt=aseer] .wrap.reg #rbtn{background:#3b2016!important;color:#fff!important;border:none;border-radius:8px;box-shadow:0 10px 22px rgba(59,32,22,.35)!important}
+body[data-rt=aseer] .wrap.reg #rbtn:hover{background:#5b3623!important}
+body[data-rt=aseer] .wrap.reg>p a,body[data-rt=aseer] .wrap.reg>.card~p{color:#f3e8de!important}
+body[data-rt=aseer] .rt-hint{color:#a37956}
+body[data-rt=aseer] .rd-hero{background:linear-gradient(135deg,#3b2016,#5b3623 60%,#a37956)!important}
+body[data-rt=aseer] .rd-sec h3{color:#3b2016!important}body[data-rt=aseer] .rd-dot,body[data-rt=aseer] .rd-steps b{background:#3b2016!important}
+body[data-rt=aseer][data-rtimg]:has(.wrap.reg){background:linear-gradient(180deg,rgba(40,22,14,.55),rgba(40,22,14,.86)),var(--rtimg) center/cover no-repeat!important;background-attachment:fixed!important}
 /* شعار الجهة الشريكة جنب شعارنا */
 .rt-logos{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap}
 .rt-logos .rt-x{font-size:20px;opacity:.55;font-weight:300}
@@ -541,6 +550,8 @@ body[data-rtc] .rt-badge{border-color:var(--rtc)!important}
 body[data-rtc] .rd-hero{background:linear-gradient(135deg,var(--rtc),color-mix(in srgb,var(--rtc) 60%,#000))!important}
 body[data-rtbg]:has(.wrap.reg){background:var(--rtbg)!important}
 body[data-rtbg]:has(.wrap.reg)::before{display:none!important}
+body[data-rtimg]:not([data-rt=aseer]):has(.wrap.reg){background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,.72)),var(--rtimg) center/cover no-repeat!important;background-attachment:fixed!important}
+body[data-rtimg]:has(.wrap.reg)::before{display:none!important}
 body[data-rtbg][data-rtdk] .wrap.reg .reghead .sub,body[data-rtbg][data-rtdk] .wrap.reg .reghead .sub b,body[data-rtbg][data-rtdk] .rt-steps div,body[data-rtbg][data-rtdk] .rt-badge{color:#fff!important}
 body[data-rtbg][data-rtdk] .wrap.reg>p a{color:#fff!important}
 body[data-rtbg][data-rtdk] .rt-badge{background:rgba(255,255,255,.12)!important;border:1px solid rgba(255,255,255,.4)!important}body[data-rtbg]:not([data-rtdk]) .rt-badge{background:#fff!important}
@@ -550,6 +561,7 @@ body[data-rtbg]:not([data-rtdk]) .rt-steps div{background:#fff!important;color:#
 body[data-rtbg]:not([data-rtdk]) .wrap.reg>p a{color:#1b2332!important}
 body[data-rtbg]:not([data-rtdk]) .wrap.reg .reghead .bsl{filter:none!important}
 .cz-box{background:#f7f9fd;border:1px solid var(--line);border-radius:12px;padding:12px;margin-bottom:12px}
+.cz-bgi{width:96px;height:54px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
 .cz-row{display:flex;align-items:center;gap:10px;margin:8px 0;flex-wrap:wrap}
 .cz-row input[type=color]{width:46px;height:34px;border:1px solid var(--line);border-radius:8px;padding:2px;background:#fff}
 .cz-logo{max-height:48px;max-width:140px;border:1px solid var(--line);border-radius:8px;padding:4px;background:#fff}
@@ -590,7 +602,8 @@ aseer:{badge:'شراكة مجتمعية',sub:o=>'عرض حصري لمنسوبي 
 biz:{badge:'برنامج مزايا الموظفين',sub:o=>'مزايا حصرية لموظفي <b>'+esc(o.name)+'</b>',h:'مزاياك تنتظرك',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:'اسم الشركة',btn:'تسجيل واستلام الكود',steps:['سجّل','يوصلك الكود','استلم من الفرع']},
 tech:{badge:'عرض خاص',sub:o=>'عرض خاص لمنسوبي <b>'+esc(o.name)+'</b>',h:'هديتك تنتظرك',name:'الاسم الكامل',phone:'رقم الجوال (واتساب)',phoneHint:'',org:null,btn:'تسجيل واستلام الكود',steps:['سجّل','يوصلك الكود','استلم من الفرع']}};
 const rtLum=h=>{const m=String(h||'').match(/^#?([0-9a-f]{6})$/i);if(!m)return 1;const n=parseInt(m[1],16),r=(n>>16)&255,g=(n>>8)&255,b=n&255;return (0.2126*r+0.7152*g+0.0722*b)/255};
-function rtApply(org){const B=document.body;['rtc','rtbg','rtdk'].forEach(k=>delete B.dataset[k]);B.style.removeProperty('--rtc');B.style.removeProperty('--rtbg');if(!org)return;
+function rtApply(org){const B=document.body;['rtc','rtbg','rtdk','rtimg'].forEach(k=>delete B.dataset[k]);B.style.removeProperty('--rtc');B.style.removeProperty('--rtbg');B.style.removeProperty('--rtimg');if(!org)return;
+  if(/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+\/=]+$/.test(org.bgImg||'')){B.dataset.rtimg='1';B.dataset.rtdk='1';B.style.setProperty('--rtimg','url("'+org.bgImg+'")')}
   if(/^#[0-9a-f]{6}$/i.test(org.color||'')){B.dataset.rtc='1';B.style.setProperty('--rtc',org.color)}
   if(/^#[0-9a-f]{6}$/i.test(org.bg||'')){B.dataset.rtbg='1';B.style.setProperty('--rtbg',org.bg2&&/^#[0-9a-f]{6}$/i.test(org.bg2)?'linear-gradient(160deg,'+org.bg+','+org.bg2+')':org.bg);if(rtLum(org.bg)<.5)B.dataset.rtdk='1'}}
 const rtOf=org=>{const t=org&&org.theme;if(t&&RT_TX[t])return t;const sct=org&&org.sector;return sct==='school'?'school':sct==='gov'?'gov':'tech'};
@@ -605,6 +618,8 @@ const fmtDT=iso=>{if(!iso)return '';try{return new Date(iso).toLocaleString('ar-
 const fmtD=d=>{if(!d)return 'غير محدد';try{return new Date(d+'T00:00:00').toLocaleDateString('ar-SA-u-ca-gregory-nu-latn',{year:'numeric',month:'long',day:'numeric'})}catch(e){return d}};
 const toLatin=s=>String(s||'').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
 function normPhone(s){let d=toLatin(s).replace(/\D/g,'');if(d.startsWith('00'))d=d.slice(2);if(d.startsWith('05')&&d.length===10)d='966'+d.slice(1);else if(d.startsWith('5')&&d.length===9)d='966'+d;return /^9665\d{8}$/.test(d)?d:null}
+function strictPhone(s){const d=toLatin(s||'').replace(/\D/g,'');return /^05\d{8}$/.test(d)?'966'+d.slice(1):null}
+const PHONE_ERR='رقم الجوال لازم يكون 10 أرقام ويبدأ بـ 05 (مثال: 0512345678)';
 const localPhone=p=>p&&p.startsWith('966')?'0'+p.slice(3):(p||'');
 function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('on'),2400)}
 async function copy(text){try{await navigator.clipboard.writeText(text);toast('تم النسخ')}catch(e){toast('انسخ يدوياً من الحقل')}}
@@ -1014,7 +1029,8 @@ function aHome(el){
 
 // ----- orgs -----
 let editOrg=null;
-let CZ_LOGO;
+let CZ_LOGO,CZ_BGI;
+function czShrinkBg(file){return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,1600/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);let q=.78,u=c.toDataURL('image/jpeg',q);while(u.length>420000&&q>.4){q-=.08;u=c.toDataURL('image/jpeg',q)}ok(u)};im.onerror=no;im.src=r.result};r.onerror=no;r.readAsDataURL(file)})}
 function czShrink(file){return new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const k=Math.min(1,400/Math.max(im.width,im.height));const c=document.createElement('canvas');c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/png'))};im.onerror=no;im.src=r.result};r.onerror=no;r.readAsDataURL(file)})}
 function aOrgs(el){
   const o=editOrg?byId(S.orgs,editOrg)||{}:{};
@@ -1030,6 +1046,8 @@ function aOrgs(el){
    '<div class="cz-row"><label class="chk" style="margin:0"><input type="checkbox" name="czb" '+(o.bg?'checked':'')+'> خلفية خاصة</label><input type="color" name="bg" value="'+esc(o.bg||'#0a3c4f')+'"><span class="small muted">مع تدرّج إلى</span><input type="color" name="bg2" value="'+esc(o.bg2||o.bg||'#0a3c4f')+'"><label class="chk" style="margin:0"><input type="checkbox" name="czb2" '+(o.bg2?'checked':'')+'> تدرّج</label></div>'+
    '<div class="cz-row"><span>شعار الجهة</span>'+(o.logo?'<img class="cz-logo" id="czLogoImg" src="'+esc(o.logo)+'" alt="">':'<img class="cz-logo hide" id="czLogoImg" alt="">')+'<label class="btn sec sm" style="margin:0">رفع شعار<input type="file" id="czLogo" accept="image/*" class="hide"></label><button type="button" class="btn sec sm'+(o.logo?'':' hide')+'" id="czLogoDel">شيل الشعار</button></div>'+
    '<small class="muted">يطلع شعار الجهة جنب شعارنا في صفحة التسجيل. ارفع الشعار الرسمي اللي عطتكم إياه الجهة.</small>'+
+   '<div class="cz-row"><span>صورة خلفية</span>'+(o.bgImg?'<img class="cz-bgi" id="czBgImg" src="'+esc(o.bgImg)+'" alt="">':'<img class="cz-bgi hide" id="czBgImg" alt="">')+'<label class="btn sec sm" style="margin:0">رفع صورة<input type="file" id="czBg" accept="image/*" class="hide"></label><button type="button" class="btn sec sm'+(o.bgImg?'':' hide')+'" id="czBgDel">شيل الصورة</button></div>'+
+   '<small class="muted">مثلاً صورة مبنى الجهة. تتصغّر تلقائياً، وتنعرض خلف الصفحة بطبقة غامقة عشان الكتابة تبان. استخدم صورة تملكها أو عطتكم إياها الجهة.</small>'+
    (editOrg?'<div class="cz-row"><a class="btn sec sm" target="_blank" rel="noopener" href="#reg-'+esc(editOrg)+'">معاينة صفحة الجهة</a><span class="small muted">احفظ أول عشان تشوف التعديل</span></div>':'')+'</div>'+
   '<label class="f"><span>الاتفاقية (العرض المطبّق)</span><select name="agreementId" id="agSel">'+(agOpts(sec)||'<option value="">— أضف اتفاقية لهذا القطاع أولاً —</option>')+'</select></label>'+
   '<div class="grid two"><label class="f"><span>اسم المسؤول</span><input type="text" name="contactName" value="'+esc(o.contactName||'')+'"></label><label class="f"><span>جوال المسؤول</span><input type="tel" name="contactPhone" value="'+esc(localPhone(o.contactPhone||''))+'" placeholder="05xxxxxxxx"></label></div>'+
@@ -1045,7 +1063,8 @@ function aOrgs(el){
     '<div class="small muted" style="margin-top:6px">الاتفاقية: '+esc(a?a.name:'—')+(a&&isExpired(a)?' <span class="pill p-bad">منتهية</span>':'')+' · '+cs.length+' مسجّل · '+g+' استلموا'+(org.active===false?' · <span class="pill p-bad">الرابط موقوف</span>':'')+(org.restrict?' · <span class="pill p-s1">قائمة معتمدة ('+(org.rosterCount||0)+')</span>':'')+'</div>'+distSummaryHtml(org)+
     '<div class="link"><input type="text" readonly value="'+esc(link)+'"><button class="btn sec sm" data-copy="'+esc(link)+'">نسخ</button></div>'+
     '<div class="row" style="margin-top:10px"><button class="btn sec sm" data-qr="'+org.id+'">QR الرابط</button>'+(org.contactPhone?'<a class="btn wa sm" target="_blank" rel="noopener" href="'+esc(waLink(org.contactPhone,contactMsg))+'">إرسال للمسؤول</a>':'')+''+(can('orgs.edit')?'<button class="btn sec sm" data-edit="'+org.id+'">تعديل</button><button class="btn sec sm" data-toggle="'+org.id+'">'+(org.active===false?'تفعيل الرابط':'إيقاف الرابط')+'</button>':'')+(can('orgs.delete')?'<button class="btn bad sm" data-odel="'+org.id+'">حذف</button>':'')+'<a class="btn sec sm" href="#reg-'+org.id+'">معاينة</a></div></div>'}).join('')||'<div class="card empty">ما فيه جهات بعد.</div>')+'</div>';
-  const f=$('#orgForm',el);CZ_LOGO=undefined;
+  const f=$('#orgForm',el);CZ_LOGO=undefined;CZ_BGI=undefined;
+  {const bi=$('#czBg',el),bim=$('#czBgImg',el),bdl=$('#czBgDel',el);if(bi)bi.onchange=async()=>{const fl=bi.files&&bi.files[0];if(!fl)return;try{CZ_BGI=await czShrinkBg(fl);bim.src=CZ_BGI;bim.classList.remove('hide');bdl.classList.remove('hide')}catch(e){toast('ما قدرت أقرأ الصورة')}bi.value=''};if(bdl)bdl.onclick=()=>{CZ_BGI='';bim.classList.add('hide');bdl.classList.add('hide')}}
   const czIn=$('#czLogo',el),czImg=$('#czLogoImg',el),czDel=$('#czLogoDel',el);
   if(czIn)czIn.onchange=async()=>{const fl=czIn.files&&czIn.files[0];if(!fl)return;try{CZ_LOGO=await czShrink(fl);czImg.src=CZ_LOGO;czImg.classList.remove('hide');czDel.classList.remove('hide')}catch(e){toast('ما قدرت أقرأ الصورة')}czIn.value=''};
   if(czDel)czDel.onclick=()=>{CZ_LOGO='';czImg.classList.add('hide');czDel.classList.add('hide')};
@@ -1072,7 +1091,7 @@ function aOrgs(el){
   f.onsubmit=async e=>{e.preventDefault();const name=f.name.value.trim();if(!name)return;const cp=f.contactPhone.value.trim();const cpn=cp?normPhone(cp):'';if(cp&&!cpn){toast('رقم المسؤول غير صحيح');return}
     const phones=parsePhones(f.roster.value);if(f.restrict.checked&&!phones.length){toast('أضف أرقام القائمة المعتمدة');return}
     const dmode=f.dmode.value;if(['fill','split','choose'].includes(dmode)&&!drows.some(r=>r.on)){toast('حدد فرع واحد على الأقل للتوزيع');return}
-    const body={name,sector:f.sector.value,theme:f.theme.value||'',color:f.czc.checked?f.color.value:'',bg:f.czb.checked?f.bg.value:'',bg2:f.czb.checked&&f.czb2.checked?f.bg2.value:'',logo:CZ_LOGO===undefined?(o.logo||''):CZ_LOGO,agreementId:f.agreementId.value||'',contactName:f.contactName.value.trim(),contactPhone:cpn||'',restrict:f.restrict.checked,rosterCount:f.restrict.checked?phones.length:0,dist:{mode:dmode,branch:dsingle,rows:drows.map(r=>({name:r.name,on:!!r.on,cap:+r.cap||0,weight:+r.weight||0})),strict:f.dstrict.checked}};
+    const body={name,sector:f.sector.value,theme:f.theme.value||'',color:f.czc.checked?f.color.value:'',bg:f.czb.checked?f.bg.value:'',bg2:f.czb.checked&&f.czb2.checked?f.bg2.value:'',logo:CZ_LOGO===undefined?(o.logo||''):CZ_LOGO,bgImg:CZ_BGI===undefined?(o.bgImg||''):CZ_BGI,agreementId:f.agreementId.value||'',contactName:f.contactName.value.trim(),contactPhone:cpn||'',restrict:f.restrict.checked,rosterCount:f.restrict.checked?phones.length:0,dist:{mode:dmode,branch:dsingle,rows:drows.map(r=>({name:r.name,on:!!r.on,cap:+r.cap||0,weight:+r.weight||0})),strict:f.dstrict.checked}};
     try{const id=editOrg||rid(6);if(f.restrict.checked||editOrg)await db.doc('rosters/'+id).set({phones:f.restrict.checked?phones:[]});if(editOrg){await db.doc('orgs/'+editOrg).update(body);toast('تم الحفظ')}else{await db.doc('orgs/'+id).set({...body,active:true,createdAt:nowISO()});toast('تم إنشاء الجهة والرابط')}editOrg=null;document.activeElement&&document.activeElement.blur();aOrgs(el)}catch(err){toast('ما تم الحفظ: '+(err.code||''))}};
   $$('[data-copy]',el).forEach(b=>b.onclick=()=>copy(b.dataset.copy));
   $$('[data-edit]',el).forEach(b=>b.onclick=()=>{editOrg=b.dataset.edit;aOrgs(el);window.scrollTo({top:0,behavior:'smooth'})});
@@ -1174,17 +1193,33 @@ async function markWa(id){const c=byId(S.customers,id);if(!c||c.waSentAt)return;
 async function custDetail(id){
   const c=byId(S.customers,id);if(!c)return;await names([...Object.values(c.redemptions||{}).map(r=>r.by),...(c.notes||[]).map(n=>n.by)]);
   const a=agreementOf(c);
-  modal('<h2>'+esc(c.name)+'</h2><p class="muted small"><span class="ltr">'+esc(maskPhone(c.phone))+'</span> · '+esc(c.orgLabel||'')+' · سجّل '+fmtDT(c.createdAt)+'</p><div class="ticket"><div class="qrbox" id="qrC"></div><div class="code">'+esc(c.id)+'</div><div class="small muted">'+esc(a?a.name:'')+' · ينتهي '+fmtD(custEnd(c,a))+'</div></div><h3 style="margin-top:14px">الهدايا</h3>'+(c.gifts||[]).map(g=>{const r=(c.redemptions||{})[g.id];return '<div class="gift '+(r?'done':'')+'"><span class="nm">'+ic('gift')+''+esc(g.name)+'</span>'+(r?'<span class="small"><span class="pill p-ok">استلم</span><br><span class="muted">'+fmtDT(r.at)+(r.branch?' · '+esc(r.branch):'')+' · '+esc(nm(r.by))+(r.amount?' · شراء '+r.amount+' ر.س':'')+(r.note?' · '+esc(r.note):'')+'</span></span>'+(can('deliver.undo')?'<button class="btn bad sm" data-undo="'+g.id+'">إلغاء التسليم</button>':'')+'':(custStatus(c).r>=allowedOf(c)?'<span class="pill p-mut">—</span>':'<span class="pill p-warn">متاحة</span>'))+'</div>'}).join('')+'<p class="small muted">'+esc(giftsText(c))+'</p><div class="gift" style="background:#f7f9fd"><span class="nm">'+ic('store')+'فرع الاستلام</span><select id="cBr" style="width:auto" '+(canAny('customers.edit','deliver.move')?'':'disabled')+'><option value="">أي فرع</option>'+branchList().map(b=>'<option '+(c.branch===b.name?'selected':'')+'>'+esc(b.name)+'</option>').join('')+'</select></div><div class="gift" style="background:#f7f9fd"><span class="nm">'+ic('key')+'رمز التسليم: <span class="code">'+esc(can('pins.view')?((OF.pins&&OF.pins[c.id])||'—'):'••••')+'</span><div class="small muted">'+(can('pins.view')?'لا ترسله إلا لصاحب البطاقة. ':'')+((+c.pinFails||0)>=PIN_MAX?'<b style="color:var(--bad)">مقفل بعد '+c.pinFails+' محاولات خاطئة</b>':(+c.pinFails?'محاولات خاطئة: '+c.pinFails:''))+'</div></span>'+((+c.pinFails||0)>0&&can('pins.unlock')?'<button class="btn sec sm" id="pinUnlock">فتح القفل</button>':'')+(can('pins.reset')?'<button class="btn sec sm" id="pinNew">رمز جديد</button>':'')+'</div>'+((c.notes||[]).length?'<h3>ملاحظات الفريق</h3>'+(c.notes||[]).slice().reverse().map(n=>'<div class="small" style="padding:6px 0;border-top:1px solid var(--line)">'+ic('note')+''+esc(n.text)+' <span class="muted">– '+esc(nm(n.by))+(n.branch?' · '+esc(n.branch):'')+' · '+fmtDT(n.at)+'</span></div>').join(''):'')+'<div class="row" style="margin-top:12px">'+(can('customers.whatsapp')&&(S.settings.hatif||{}).channelId?'<button class="btn ok" id="dhatif">'+ic('whatsapp')+'إرسال تلقائي عبر هاتف</button>':'')+(can('customers.whatsapp')?'<a class="btn wa" target="_blank" rel="noopener" id="dwa" href="'+esc(waLink(c.phone,fillMsg(c)))+'">إرسال واتساب</a>':'')+(can('customers.delete')?'<button class="btn bad" id="delC">حذف العميل</button>':'')+'</div><p class="small muted">'+(c.waSentAt?'آخر إرسال واتساب: '+fmtDT(c.waSentAt):'لم يُرسل له واتساب بعد')+'</p>',(m,close)=>{
+  modal('<h2>'+esc(c.name)+'</h2><p class="muted small"><span class="ltr">'+esc(maskPhone(c.phone))+'</span>'+(can('customers.edit')?' <button class="btn sec sm" id="ePh" style="padding:3px 10px">'+ic('phone')+'تعديل الرقم</button>':'')+' · '+esc(c.orgLabel||'')+' · سجّل '+fmtDT(c.createdAt)+'</p><div class="ticket"><div class="qrbox" id="qrC"></div><div class="code">'+esc(c.id)+'</div><div class="small muted">'+esc(a?a.name:'')+' · ينتهي '+fmtD(custEnd(c,a))+'</div></div><h3 style="margin-top:14px">الهدايا</h3>'+(c.gifts||[]).map(g=>{const r=(c.redemptions||{})[g.id];return '<div class="gift '+(r?'done':'')+'"><span class="nm">'+ic('gift')+''+esc(g.name)+'</span>'+(r?'<span class="small"><span class="pill p-ok">استلم</span><br><span class="muted">'+fmtDT(r.at)+(r.branch?' · '+esc(r.branch):'')+' · '+esc(nm(r.by))+(r.amount?' · شراء '+r.amount+' ر.س':'')+(r.note?' · '+esc(r.note):'')+'</span></span>'+(can('deliver.undo')?'<button class="btn bad sm" data-undo="'+g.id+'">إلغاء التسليم</button>':'')+'':(custStatus(c).r>=allowedOf(c)?'<span class="pill p-mut">—</span>':'<span class="pill p-warn">متاحة</span>'))+'</div>'}).join('')+'<p class="small muted">'+esc(giftsText(c))+'</p><div class="gift" style="background:#f7f9fd"><span class="nm">'+ic('store')+'فرع الاستلام</span><select id="cBr" style="width:auto" '+(canAny('customers.edit','deliver.move')?'':'disabled')+'><option value="">أي فرع</option>'+branchList().map(b=>'<option '+(c.branch===b.name?'selected':'')+'>'+esc(b.name)+'</option>').join('')+'</select></div><div class="gift" style="background:#f7f9fd"><span class="nm">'+ic('key')+'رمز التسليم: <span class="code">'+esc(can('pins.view')?((OF.pins&&OF.pins[c.id])||'—'):'••••')+'</span><div class="small muted">'+(can('pins.view')?'لا ترسله إلا لصاحب البطاقة. ':'')+((+c.pinFails||0)>=PIN_MAX?'<b style="color:var(--bad)">مقفل بعد '+c.pinFails+' محاولات خاطئة</b>':(+c.pinFails?'محاولات خاطئة: '+c.pinFails:''))+'</div></span>'+((+c.pinFails||0)>0&&can('pins.unlock')?'<button class="btn sec sm" id="pinUnlock">فتح القفل</button>':'')+(can('pins.reset')?'<button class="btn sec sm" id="pinNew">رمز جديد</button>':'')+'</div>'+((c.notes||[]).length?'<h3>ملاحظات الفريق</h3>'+(c.notes||[]).slice().reverse().map(n=>'<div class="small" style="padding:6px 0;border-top:1px solid var(--line)">'+ic('note')+''+esc(n.text)+' <span class="muted">– '+esc(nm(n.by))+(n.branch?' · '+esc(n.branch):'')+' · '+fmtDT(n.at)+'</span></div>').join(''):'')+'<div class="row" style="margin-top:12px">'+(can('customers.whatsapp')&&(S.settings.hatif||{}).channelId?'<button class="btn ok" id="dhatif">'+ic('whatsapp')+'إرسال تلقائي عبر هاتف</button>':'')+(can('customers.whatsapp')?'<a class="btn wa" target="_blank" rel="noopener" id="dwa" href="'+esc(waLink(c.phone,fillMsg(c)))+'">إرسال واتساب</a>':'')+(can('customers.delete')?'<button class="btn bad" id="delC">حذف العميل</button>':'')+'</div><p class="small muted">'+(c.waSentAt?'آخر إرسال واتساب: '+fmtDT(c.waSentAt):'لم يُرسل له واتساب بعد')+'</p>',(m,close)=>{
     drawQR($('#qrC',m),c.id,170);
     if($('#dwa',m))$('#dwa',m).addEventListener('click',()=>markWa(c.id));
-    if($('#dhatif',m))$('#dhatif',m).onclick=async()=>{const b=$('#dhatif',m);b.disabled=true;b.textContent='جاري الإرسال…';try{const {data}=await OF.sb.functions.invoke('hatif-send',{body:{mode:'manual',code:c.id}});if(data&&data.ok){toast('تم الإرسال عبر هاتف');b.textContent='تم الإرسال '+ic('check')}else{toast('ما انرسلت: '+((data&&(data.error||data.status))||''));b.disabled=false;b.textContent='إعادة المحاولة'}}catch(x){toast('ما انرسلت');b.disabled=false;b.textContent='إعادة المحاولة'}};
+    if($('#dhatif',m))$('#dhatif',m).onclick=async()=>{const b=$('#dhatif',m);b.disabled=true;b.textContent='جاري الإرسال…';try{const {data}=await OF.sb.functions.invoke('hatif-send',{body:{mode:'manual',code:c.id}});if(data&&data.ok){toast('تم الإرسال عبر هاتف');b.innerHTML='تم الإرسال '+ic('check')}else{toast('ما انرسلت: '+((data&&(data.error||data.status))||''));b.disabled=false;b.textContent='إعادة المحاولة'}}catch(x){toast('ما انرسلت');b.disabled=false;b.textContent='إعادة المحاولة'}};
     $$('[data-undo]',m).forEach(b=>b.onclick=async()=>{close();if(!(await confirmBox('إلغاء تسليم الهدية','ترجع الهدية لرصيد العميل ويقدر يستلمها مرة ثانية.','إلغاء التسليم','bad')))return;const red={...(c.redemptions||{})};delete red[b.dataset.undo];try{const dd=await db.collection('deliveries').where('customerId','==',c.id).get();for(const d of dd.docs){if(d.data().giftId===b.dataset.undo)await db.doc('deliveries/'+d.id).delete()}const snap=await db.doc('customers/'+c.id).get();const body={...snap.data(),redemptions:red};await db.doc('customers/'+c.id).set(body);toast('تم إلغاء التسليم')}catch(e){toast('تعذّر الإلغاء')}});
     $('#cBr',m).onchange=async e=>{const nb=e.target.value;try{const snap=await db.doc('customers/'+c.id).get();const cur=snap.data()||{};const notes=(cur.notes||[]).concat([{at:nowISO(),by:me||'',text:'تغيير فرع الاستلام إلى '+(nb||'أي فرع')+' (من الإدارة)',branch:''}]).slice(-50);await db.doc('customers/'+c.id).update({branch:nb,branchStrict:!!nb&&cur.branchStrict!==false,notes});toast('تم تغيير الفرع – أعد إرسال الرسالة لو تبي يوصله الرابط الجديد')}catch(x){toast('تعذّر')}};
     if($('#pinUnlock',m))$('#pinUnlock',m).onclick=async()=>{try{const r=await OF.sb.rpc('of_unlock',{p_code:c.id});if(r.error)throw r.error;OF.refresh();toast('تم فتح القفل');close()}catch(e){toast('تعذّر')}};
     if($('#pinNew',m))$('#pinNew',m).onclick=async()=>{close();if(!(await confirmBox('رمز تسليم جديد','يتغير الرمز ويُلغى القديم. لازم ترسل الرسالة للعميل مرة ثانية.','إنشاء رمز جديد')))return;try{const r=await OF.sb.rpc('of_new_pin',{p_code:c.id});if(r.error)throw r.error;OF.pins[c.id]=r.data;await db.doc('customers/'+c.id).update({waSentAt:null});toast('تم – أرسل له الواتساب من جديد')}catch(e){toast('تعذّر')}};
+    if($('#ePh',m))$('#ePh',m).onclick=()=>{close();editPhone(c)};
     if($('#delC',m))$('#delC',m).onclick=async()=>{close();if(!(await typedConfirm('حذف العميل','يُحذف <b>'+esc(c.name)+'</b> (<span class="code">'+esc(c.id)+'</span>) وكوده وهداياه نهائياً، وما يقدر يرجع.')))return;try{await db.doc('customers/'+c.id).delete();toast('تم الحذف')}catch(e){toast('تعذّر الحذف')}};
   });
 }
+function editPhone(c){modal('<h2>تعديل رقم الجوال</h2><p class="muted small">'+esc(c.name)+' · <span class="code">'+esc(c.id)+'</span></p><label class="f"><span>الرقم الحالي</span><input type="text" value="'+esc(localPhone(c.phone))+'" disabled style="direction:ltr;text-align:right"></label><label class="f"><span>الرقم الجديد</span><input type="tel" id="nPh" inputmode="numeric" maxlength="10" placeholder="05xxxxxxxx" style="direction:ltr;text-align:right"></label><label class="f"><span>سبب التعديل (اختياري)</span><input type="text" id="nRs" placeholder="مثال: العميل سجّل رقم غلط"></label><div class="err" id="nEr"></div><label class="chk"><input type="checkbox" id="nWa" checked> أرسل بطاقة الهدية على الرقم الجديد بعد الحفظ</label><div class="row"><button class="btn" id="nOk">حفظ الرقم</button><button class="btn sec" data-x>إلغاء</button></div>',(m,close)=>{
+  const inp=$('#nPh',m),er=$('#nEr',m);setTimeout(()=>inp.focus(),50);m.querySelector('[data-x]').onclick=close;
+  $('#nOk',m).onclick=async()=>{er.textContent='';const nw=strictPhone(inp.value);if(!nw){er.textContent=PHONE_ERR;return}if(nw===c.phone){er.textContent='الرقم الجديد نفس الحالي';return}
+    const b=$('#nOk',m);b.disabled=true;b.textContent='جاري الحفظ…';
+    try{const dup=await db.collection('customers').where('phone','==',nw).get();const other=dup.docs.find(d=>d.id!==c.id);if(other&&((S.settings||{}).onePhone!==false)){er.textContent='الرقم مسجّل لعميل ثاني ('+other.id+')';b.disabled=false;b.textContent='حفظ الرقم';return}
+      const snap=await db.doc('customers/'+c.id).get();const cur=snap.data()||{};const rs=$('#nRs',m).value.trim();
+      const notes=(cur.notes||[]).concat([{at:nowISO(),by:me||'',text:'تعديل رقم الجوال من '+localPhone(cur.phone||c.phone)+' إلى '+localPhone(nw)+(rs?' – '+rs:''),branch:''}]).slice(-50);
+      const hist=(cur.phoneHistory||[]).concat([{from:cur.phone||c.phone,to:nw,at:nowISO(),by:me||'',reason:rs}]).slice(-20);
+      await db.doc('customers/'+c.id).update({phone:nw,notes,phoneHistory:hist,waSentAt:null});
+      toast('تم تعديل الرقم');
+      if($('#nWa',m).checked){try{const {data}=await OF.sb.functions.invoke('hatif-send',{body:{mode:'manual',code:c.id}});toast(data&&data.ok?'تم تعديل الرقم وإرسال البطاقة للرقم الجديد':'تم تعديل الرقم – ما انرسلت البطاقة، أرسلها من تفاصيل العميل')}catch(x){}}
+      close();
+    }catch(x){er.textContent='تعذّر الحفظ – تأكد من صلاحية تعديل العملاء';b.disabled=false;b.textContent='حفظ الرقم'}};
+  inp.onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('#nOk',m).click()}};
+})}
 async function saveFile(fn,data){if(dl){try{await dl.save({filename:fn,data});return true}catch(e){if(e&&e.code==='declined')return false;toast('تعذّر الحفظ: '+(e.code||''));return false}}toast('التنزيل غير متاح في هذا العرض');return false}
 function xlsxBlob(sheets){const wb=XLSX.utils.book_new();sheets.forEach(([name,rows])=>{const ws=XLSX.utils.aoa_to_sheet(rows);ws['!cols']=rows[0].map((_,i)=>({wch:Math.min(45,Math.max(10,...rows.slice(0,200).map(r=>String(r[i]==null?'':r[i]).length+2)))}));if(!wb.Workbook)wb.Workbook={Views:[{RTL:true}]};XLSX.utils.book_append_sheet(wb,ws,name)});return new Blob([XLSX.write(wb,{bookType:'xlsx',type:'array'})])}
 async function exportXLSX(list){
@@ -1472,7 +1507,7 @@ function drawMode(){
   el.innerHTML='<form id="sform" class="row"><input type="text" id="sq" class="bigin" '+(isP?'inputmode="tel" placeholder="05xxxxxxxx"':'placeholder="رمز العميل – 6 خانات" style="text-transform:uppercase"')+' autocomplete="off" style="flex:1"><button class="btn" type="submit" style="padding:14px 20px">استعلام</button></form>';
   const q=$('#sq');setTimeout(()=>q.focus(),50);
   $('#sform').onsubmit=e=>{e.preventDefault();staffSearch(q.value,sMode)};
-  q.oninput=e=>{const v=toLatin(e.target.value).trim();if(!isP&&/^[A-Za-z0-9]{6}$/.test(v))staffSearch(v,'code');else if(isP&&normPhone(v))staffSearch(v,'phone')};
+  q.oninput=e=>{const v=toLatin(e.target.value).trim();if(!isP&&/^[A-Za-z0-9]{6}$/.test(v))staffSearch(v,'code');else if(isP&&strictPhone(v))staffSearch(v,'phone')};
 }
 function drawRecent(){const el=$('#recent');if(!el)return;const r=recentGet();el.innerHTML=r.length&&!staffCurrent?'<div class="card"><h3>آخر استعلامات هذا الجهاز</h3>'+r.map(x=>'<div class="gift" style="cursor:pointer;padding:9px 12px" data-rc="'+esc(x.id)+'"><span class="nm">'+esc(x.name)+' <span class="small muted">'+esc(x.org)+'</span></span><span class="code small">'+esc(x.id)+'</span></div>').join('')+'</div>':'';$$('[data-rc]',el).forEach(d=>d.onclick=()=>showCustomer(d.dataset.rc))}
 function todayKey(){return 'bs_today_'+new Date().toISOString().slice(0,10)}
@@ -1510,11 +1545,11 @@ async function staffSearch(raw,mode){
   const m=v.match(/card-([A-Za-z0-9]+)/);if(m)v=m[1];
   const res=$('#sres');res.innerHTML='<div class="card empty">جاري الاستعلام…</div>';
   try{
-    const ph=normPhone(v);
+    const ph=mode==='phone'?strictPhone(v):normPhone(v);
     if(ph&&mode!=='code'){const s=await db.collection('customers').where('phone','==',ph).get();if(s.empty){res.innerHTML='<div class="card empty">ما فيه عميل مسجّل بالرقم <span class="ltr">'+esc(localPhone(ph))+'</span>.</div>';return}
       if(s.size===1)return showCustomer(s.docs[0].id);
       staffList=s.docs.map(d=>({id:d.id,...d.data()}));res.innerHTML='<div class="card"><h3>الرقم مسجّل في أكثر من جهة – اختر</h3>'+staffList.map(c=>{const st=custStatus(c);return '<div class="gift"><span class="nm">'+esc(c.orgLabel)+'<br><span class="code small">'+esc(c.id)+'</span></span><span class="pill '+st.cls+'">'+st.t+'</span><button class="btn sm" data-pick="'+c.id+'">فتح</button></div>'}).join('')+'</div>';$$('[data-pick]',res).forEach(b=>b.onclick=()=>showCustomer(b.dataset.pick));return}
-    if(mode==='phone'){res.innerHTML='<div class="card empty">رقم الجوال غير صحيح – اكتبه 05xxxxxxxx.</div>';return}
+    if(mode==='phone'){res.innerHTML='<div class="card empty">'+PHONE_ERR+'</div>';return}
     let code=v.toUpperCase().replace(/[^A-Z0-9]/g,'');if(code.length===10&&/^\d{4}$/.test(code.slice(6)))code=code.slice(0,6);
     if(code.length<4){res.innerHTML='<div class="card empty">اكتب رقم العميل كامل (6 خانات).</div>';return}
     const d=await db.doc('customers/'+code).get();if(!d.exists){res.innerHTML='<div class="card empty">رقم العميل <span class="code">'+esc(code)+'</span> غير موجود.</div>';return}
@@ -1597,7 +1632,7 @@ function ticketForm(pre){
   '<label class="f"><span>ملاحظة / كيف تأكدت من هويته</span><input type="text" name="note" placeholder="مثال: شفت بطاقة الطالب"></label><div class="err" id="tkErr"></div>'+
   '<button class="btn big" type="submit">إرسال الطلب</button></form><div id="tkDone"></div>',(m,close)=>{
     const f=$('#tkf',m);
-    f.onsubmit=async e=>{e.preventDefault();const er=$('#tkErr',m);er.textContent='';const nw=normPhone(f.nw.value);if(!nw){er.textContent='الرقم الجديد غير صحيح';return}const old=f.old.value.trim()?normPhone(f.old.value):'';if(f.old.value.trim()&&!old&&!pre.oldPhone){er.textContent='الرقم القديم غير صحيح (أو اتركه فاضي)';return}if(old&&old===nw){er.textContent='الرقم الجديد نفس القديم';return}
+    f.onsubmit=async e=>{e.preventDefault();const er=$('#tkErr',m);er.textContent='';const nw=strictPhone(f.nw.value);if(!nw){er.textContent='الرقم الجديد: '+PHONE_ERR;return}const old=f.old.value.trim()?normPhone(f.old.value):'';if(f.old.value.trim()&&!old&&!pre.oldPhone){er.textContent='الرقم القديم غير صحيح (أو اتركه فاضي)';return}if(old&&old===nw){er.textContent='الرقم الجديد نفس القديم';return}
       const body={status:'open',name:f.name.value.trim(),oldPhone:pre.oldPhone||old||'',oldPhoneRaw:f.old.value.trim(),newPhone:nw,orgLabel:f.org.value.trim(),code:toLatin(f.code.value).toUpperCase().replace(/[^A-Z0-9]/g,''),customerId:pre.customerId||'',reason:f.reason.value,note:f.note.value.trim(),by:me||'',branch:br,createdAt:nowISO()};
       try{const ref=await db.collection('tickets').add(body);toast('تم إرسال الطلب');drawMyTickets();
         let ap='';try{const sd=await db.doc('settings/main').get();if(sd.exists)ap=sd.data().approverPhone||''}catch(x){}
@@ -1623,12 +1658,12 @@ async function renderRegister(orgId){
   if(info.allOut){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">نفدت هدايا هذا العرض، شكراً لاهتمامك.</div>'+back+'</div>';return}
   if(org.active===false||!ag||ag.active===false||isExpired(ag)){$('#app').innerHTML='<div class="wrap reg">'+head+'<div class="card empty">التسجيل في هذا العرض مغلق حالياً.</div>'+back+'</div>';return}
   $('#app').innerHTML='<div class="wrap reg">'+head+'<div class="rt-steps">'+T.steps.map((x,i)=>'<div><b>'+(i+1)+'</b>'+x+'</div>').join('')+'</div><div class="card"><h2 style="text-align:center;font-size:26px;margin:4px 0 16px">'+ic('gift',26)+' '+T.h+'</h2>'+
-  '<form id="rf"><label class="f"><span>'+T.name+'</span><input type="text" name="name" required autocomplete="name"></label><label class="f"><span>'+T.phone+(T.phoneHint?'<small class="rt-hint">'+T.phoneHint+'</small>':'')+'</span><input type="tel" name="phone" required placeholder="05xxxxxxxx" inputmode="tel" style="direction:ltr;text-align:right"></label><label class="f"><span>'+(T.org||ORG_LABEL[org.sector])+'</span><input type="text" name="orgLabel" required value="'+esc(org.name)+'"></label><div class="err" id="rerr"></div>'+(pre.need?'<label class="f"><span>اختر الفرع اللي بتستلم منه</span><select name="brc" required><option value="">— اختر —</option>'+pre.open.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')+'</select></label>':'')+'<button class="btn big" type="submit" id="rbtn">'+T.btn+'</button><p class="small muted" style="text-align:center;margin:8px 0 0">بالتسجيل توافق على استلام رسالة واتساب من بصمة الاهتمام.</p></form></div>'+back+'</div>';
+  '<form id="rf"><label class="f"><span>'+T.name+'</span><input type="text" name="name" required autocomplete="name"></label><label class="f"><span>'+T.phone+(T.phoneHint?'<small class="rt-hint">'+T.phoneHint+'</small>':'')+'</span><input type="tel" name="phone" required placeholder="05xxxxxxxx" inputmode="numeric" maxlength="10" style="direction:ltr;text-align:right"></label><label class="f"><span>'+(T.org||ORG_LABEL[org.sector])+'</span><input type="text" name="orgLabel" required value="'+esc(org.name)+'"></label><div class="err" id="rerr"></div>'+(pre.need?'<label class="f"><span>اختر الفرع اللي بتستلم منه</span><select name="brc" required><option value="">— اختر —</option>'+pre.open.map(n=>'<option value="'+esc(n)+'">'+esc(n)+'</option>').join('')+'</select></label>':'')+'<button class="btn big" type="submit" id="rbtn">'+T.btn+'</button><p class="small muted" style="text-align:center;margin:8px 0 0">بالتسجيل توافق على استلام رسالة واتساب من بصمة الاهتمام.</p></form></div>'+back+'</div>';
   const f=$('#rf');
   f.onsubmit=async e=>{e.preventDefault();const err=$('#rerr');err.textContent='';
-    const name=f.name.value.trim().replace(/\s+/g,' ');const phone=normPhone(f.phone.value);const orgLabel=f.orgLabel.value.trim();
+    const name=f.name.value.trim().replace(/\s+/g,' ');const phone=strictPhone(f.phone.value);const orgLabel=f.orgLabel.value.trim();
     if(name.split(' ').length<2){err.textContent='اكتب الاسم الأول واسم العائلة على الأقل';return}
-    if(!phone){err.textContent='رقم الجوال غير صحيح – اكتبه بصيغة 05xxxxxxxx';return}
+    if(!phone){err.textContent=PHONE_ERR;return}
     const btn=$('#rbtn');btn.disabled=true;btn.textContent='جاري التسجيل…';
     const reset=m=>{btn.disabled=false;btn.textContent=T.btn;err.textContent=m};
     let r;try{r=await OF.sb.rpc('of_public_register',{p_org:org.id,p_name:name,p_phone:phone,p_label:orgLabel,p_branch:f.brc?f.brc.value:null})}catch(x){r={error:x}}
