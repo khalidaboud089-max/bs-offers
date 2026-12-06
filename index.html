@@ -782,6 +782,26 @@ body:not([data-rtdk]):not([data-rt=aseer]):not([data-rt=edu]):not([data-rt=tech]
 @media (max-width:880px){.as-nav{gap:0}.as-nav a{font-size:12.5px;padding:6px 8px}.as-nav a:nth-child(3){display:none}}
 @media (max-width:420px){.as-top{flex-wrap:wrap;gap:10px;justify-content:center!important}}
 body[data-rt] .as-am.as-raw{filter:none!important;height:56px}@media (max-width:880px){body[data-rt] .as-am.as-raw{height:42px}}
+
+/* لوحة شعارات زجاجية احترافية (الأمانة/التعليم) */
+body[data-rt=aseer] .as-top,body[data-rt=edu] .as-top{border-bottom:0!important;padding:0!important;margin-top:20px!important;align-items:center}
+body[data-rt=aseer] .as-logos,body[data-rt=edu] .as-logos{--plate:rgba(8,44,42,.72);--plate2:rgba(6,34,32,.62);display:flex;align-items:center;gap:26px!important;padding:16px 30px;border-radius:18px;background:linear-gradient(180deg,var(--plate),var(--plate2));border:1px solid rgba(255,255,255,.18);box-shadow:0 14px 34px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.14);backdrop-filter:blur(16px) saturate(1.2);-webkit-backdrop-filter:blur(16px) saturate(1.2)}
+body[data-rt=aseer] .as-logos{--plate:rgba(52,28,18,.78);--plate2:rgba(40,21,13,.68)}
+body[data-rt=aseer] .as-logos .as-am,body[data-rt=edu] .as-logos .as-am{height:60px!important;width:auto;filter:brightness(0) invert(1) drop-shadow(0 1px 2px rgba(0,0,0,.35))!important}
+body[data-rt=aseer] .as-logos .as-am.as-raw{height:58px!important;filter:drop-shadow(0 1px 2px rgba(0,0,0,.35))!important}
+body[data-rt=aseer] .as-logos .bsl,body[data-rt=edu] .as-logos .bsl{filter:brightness(0) invert(1) drop-shadow(0 1px 2px rgba(0,0,0,.35))!important;transform:scale(1.12);transform-origin:center}
+body[data-rt=aseer] .as-logos .as-div,body[data-rt=edu] .as-logos .as-div{display:block;height:44px!important;width:1px!important;background:linear-gradient(180deg,transparent,rgba(255,255,255,.55),transparent)!important}
+body[data-rt=aseer] .as-nav,body[data-rt=edu] .as-nav{padding:6px;border-radius:14px;background:rgba(8,44,42,.6);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+body[data-rt=aseer] .as-nav{background:rgba(52,28,18,.62)}
+@media (max-width:880px){
+ body[data-rt=aseer] .as-top,body[data-rt=edu] .as-top{flex-direction:column;gap:12px;margin-top:14px!important}
+ body[data-rt=aseer] .as-logos,body[data-rt=edu] .as-logos{gap:16px!important;padding:12px 18px;border-radius:16px}
+ body[data-rt=aseer] .as-logos .as-am,body[data-rt=edu] .as-logos .as-am{height:44px!important}
+ body[data-rt=aseer] .as-logos .as-am.as-raw{height:42px!important}
+ body[data-rt=aseer] .as-logos .bsl,body[data-rt=edu] .as-logos .bsl{transform:none}
+ body[data-rt=aseer] .as-logos .as-div,body[data-rt=edu] .as-logos .as-div{height:34px!important}
+ body[data-rt=aseer] .as-nav a:nth-child(3),body[data-rt=edu] .as-nav a:nth-child(3){display:inline-block}
+}
 </style>
 </head>
 <body>
